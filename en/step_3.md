@@ -6,7 +6,7 @@ Add equipment the player can unlock to make every click worth more.
 >
 > Make a variable called `pizzas per click`{:class="block3variables"}. This is how much one click adds to the demo project's score.
 >
-> If your score variable is not `pizzas`{:class="block3variables"}, give this variable a matching name, such as `coins per click` or `goals per click`.
+> If your score variable is not `pizzas`{:class="block3variables"}, give this variable a matching name, such as `coins per click`{:class="block3variables"} or `goals per click`{:class="block3variables"}.
 
 > [!TIP]
 >
@@ -14,7 +14,7 @@ Add equipment the player can unlock to make every click worth more.
 
 > [!TASK]
 >
-> Click the `Stage`{:class="block3looks"} and set `pizzas per click`{:class="block3variables"} to `1` on the green flag, so a click always adds at least one.
+> Click the **Stage** and set `pizzas per click`{:class="block3variables"} to `1`{:class="block3variables"} on the green flag, so a click always adds at least one.
 >
 > ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
 >
@@ -26,7 +26,7 @@ Add equipment the player can unlock to make every click worth more.
 
 > [!TASK]
 >
-> On your main clicker sprite, make each click use the variable instead of a fixed `1`.
+> On your main clicker sprite, make each click use the variable instead of a fixed `1`{:class="block3variables"}.
 >
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
@@ -39,7 +39,7 @@ Add equipment the player can unlock to make every click worth more.
 > change size by (-10)
 > ```
 
-Nothing changes yet, because `pizzas per click`{:class="block3variables"} is still `1`. The equipment will raise it.
+Nothing changes yet, because `pizzas per click`{:class="block3variables"} is still 1. The equipment will raise it.
 
 > [!TASK]
 >
@@ -51,7 +51,7 @@ Nothing changes yet, because `pizzas per click`{:class="block3variables"} is sti
 
 > [!TASK]
 >
-> Select the equipment sprite and use the **Size** box below the Stage to make it fit. The demo project's cutter is `30`% size.
+> Select the equipment sprite and use the **Size** box below the Stage to make it fit. The demo project's cutter is 30% size.
 >
 > Drag it near the bottom of the Stage, leaving room for two more equipment sprites beside it.
 
@@ -88,7 +88,7 @@ Nothing changes yet, because `pizzas per click`{:class="block3variables"} is sti
 >
 > Make the equipment appear only once the player can afford it. The sound and speech bubble tell the player what has just appeared.
 >
-> The cutter costs `25` of the score variable, so it appears when the player has more than `24`. Use bigger numbers to make later equipment more expensive.
+> The cutter costs 25 of the score variable, so it appears when the player has more than `24`{:class="block3operators"}. Use bigger numbers to make later equipment more expensive.
 >
 > ```blocks3
 > when green flag clicked
@@ -111,7 +111,7 @@ Nothing changes yet, because `pizzas per click`{:class="block3variables"} is sti
 
 > [!TASK]
 >
-> Make it buyable. Check that the cutter is still wearing its first costume and that the player has at least `25` pizzas. Subtract its price, upgrade the player's clicks, then switch to the "bought" costume. The costume remembers that it has been bought, so later clicks do nothing.
+> Make it buyable. Check that the cutter is still wearing its first costume and that the player has at least 25 pizzas. Subtract its price, upgrade the player's clicks, then switch to the "bought" costume. The costume remembers that it has been bought, so later clicks do nothing.
 >
 > <p align="center"><img src="images/cutter.png" alt="Cutter sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >

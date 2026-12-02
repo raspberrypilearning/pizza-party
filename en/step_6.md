@@ -12,7 +12,7 @@ Add a second, more powerful helper that makes five pizzas per second instead of 
 
 > [!TASK]
 >
-> Use the **Size** box below the Stage to resize the second helper, then drag it into a clear position. The demo project's granny is `30`% size and sits below the chef on the right.
+> Use the **Size** box below the Stage to resize the second helper, then drag it into a clear position. The demo project's granny is 30% size and sits below the chef on the right.
 
 > [!TASK]
 >
@@ -36,7 +36,7 @@ Add a second, more powerful helper that makes five pizzas per second instead of 
 
 > [!TASK]
 >
-> Click the `Stage`{:class="block3looks"} and add starting values for the new variables. The second helper starts at `100` pizzas because it works five times faster.
+> Click the **Stage** and add starting values for the new variables. The second helper starts at 100 pizzas because it works five times faster.
 >
 > ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
 >
@@ -55,7 +55,7 @@ Add a second, more powerful helper that makes five pizzas per second instead of 
 > end
 > ```
 
-Click the green flag. The new readouts should show `grannies 0` and `granny price 100`.
+Click the green flag. The new readouts should show `grannies`{:class="block3variables"} as 0 and `granny price`{:class="block3variables"} as 100.
 
 > [!TASK]
 >
@@ -97,9 +97,9 @@ Click the green flag and build the score. The first helper should appear at 50 p
 
 > [!TASK]
 >
-> On the `Stage`{:class="block3looks"}, update the `update pizzas per second`{:class="block3custom"} definition.
+> On the **Stage**, update the `update pizzas per second`{:class="block3custom"} definition.
 >
-> The number of chefs is already their contribution because each makes one pizza per second. Each granny makes five, so multiply only `grannies`{:class="block3variables"} by `5`.
+> The number of chefs is already their contribution because each makes one pizza per second. Each granny makes five, so multiply only `grannies`{:class="block3variables"} by `5`{:class="block3operators"}.
 >
 > ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
 >
@@ -112,7 +112,7 @@ Click the green flag and build the score. The first helper should appear at 50 p
 >
 > Choosing costs and rewards so each upgrade feels worthwhile is called **game balancing**.
 
-Buy one first helper and one granny. `pizzas per second` should become `6`: one from the first helper and five from the granny. Stop clicking and check that the score rises by six each second.
+Buy one first helper and one granny. `pizzas per second`{:class="block3variables"} should become 6: one from the first helper and five from the granny. Stop clicking and check that the score rises by six each second.
 
 You now have a full endless clicker: clicks, equipment, and repeatable helpers all working together.
 

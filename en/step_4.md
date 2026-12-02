@@ -12,7 +12,7 @@ Build on the cutter prototype with two more upgrades that make every click worth
 
 > [!TASK]
 >
-> Use the **Size** box below the Stage to resize the rolling pin, then drag it beside the cutter. The demo project's rolling pin is `30`% size.
+> Use the **Size** box below the Stage to resize the rolling pin, then drag it beside the cutter. The demo project's rolling pin is 30% size.
 
 > [!TASK]
 >
@@ -30,7 +30,7 @@ Build on the cutter prototype with two more upgrades that make every click worth
 
 > [!TASK]
 >
-> Update the copied scripts for the rolling pin. It costs `500` and sets `pizzas per click`{:class="block3variables"} to `6`.
+> Update the copied scripts for the rolling pin. It costs 500 and sets `pizzas per click`{:class="block3variables"} to `6`{:class="block3variables"}.
 >
 > <p align="center"><img src="images/rolling_pin.png" alt="Rolling pin sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
@@ -67,7 +67,7 @@ Click until the score reaches 500. The rolling pin appears; click it to buy it a
 
 > [!TASK]
 >
-> Resize the oven and drag it beside the other equipment. The demo project's oven is `17`% size.
+> Resize the oven and drag it beside the other equipment. The demo project's oven is 17% size.
 
 > [!TASK]
 >
@@ -81,7 +81,7 @@ Click until the score reaches 500. The rolling pin appears; click it to buy it a
 
 > [!TASK]
 >
-> Update the copied scripts for the oven. It costs `3000` and sets `pizzas per click`{:class="block3variables"} to `24`.
+> Update the copied scripts for the oven. It costs 3000 and sets `pizzas per click`{:class="block3variables"} to `24`{:class="block3variables"}.
 >
 > <p align="center"><img src="images/oven.png" alt="Oven sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
@@ -110,7 +110,7 @@ Click until the score reaches 3000. Buy the oven and check that its green-tick c
 
 > [!TASK]
 >
-> To win, make it so a player needs to get all the upgrades. On your main clicker sprite, update the `wait until`{:class="block3control"} so the player needs a high score **and** all the equipment (which sets `pizzas per click`{:class="block3variables"} to `24` in the demo project).
+> To win, make it so a player needs to get all the upgrades. On your main clicker sprite, update the `wait until`{:class="block3control"} so the player needs a high score **and** all the equipment (which sets `pizzas per click`{:class="block3variables"} to `24`{:class="block3variables"} in the demo project).
 >
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >

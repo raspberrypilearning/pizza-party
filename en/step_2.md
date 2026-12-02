@@ -26,7 +26,7 @@ Add something to click and a score that goes up when you click it.
 
 > [!TASK]
 >
-> Make a score variable and give it a sensible plural name, such as `pizzas`, `coins`, `goals`, or `stars`. Tick it so the player can see their score.
+> Make a score variable and give it a sensible plural name, such as `pizzas`{:class="block3variables"}, `coins`{:class="block3variables"}, `goals`{:class="block3variables"}, or `stars`{:class="block3variables"}. Tick it so the player can see their score.
 >
 > The demo blocks use `pizzas`{:class="block3variables"}. If you choose another name, use your variable wherever you see `pizzas`{:class="block3variables"}.
 >
@@ -118,7 +118,7 @@ Click your sprite. Your score variable goes up.
 
 > [!TASK]
 >
-> Click the `Stage`{:class="block3looks"} and reset the score on the green flag.
+> Click the **Stage** and reset the score on the green flag.
 >
 > ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
 >
