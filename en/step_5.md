@@ -162,7 +162,7 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 
 > [!TASK]
 >
-> Finish the green flag script with the game's clock. Every second, it adds the current `pizzas per second`{:class="block3variables"} rate to the score.
+> Finish the green flag script with the game's clock. Replace `set pizzas per second to 0`{:class="block3variables"} with your `update pizzas per second`{:class="block3custom"} block. Then add a `forever`{:class="block3control"} loop that adds the current `pizzas per second`{:class="block3variables"} rate to the score every second.
 >
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
@@ -172,8 +172,8 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 > set [pizzas per click v] to (1)
 > set [chefs v] to (0)
 > set [chef price v] to (50)
-> update pizzas per second :: custom
-> forever
+> +update pizzas per second :: custom
+> +forever
 > wait (1) seconds
 > change [pizzas v] by (pizzas per second)
 > end
