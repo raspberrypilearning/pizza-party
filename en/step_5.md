@@ -147,7 +147,9 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 
 > [!TASK]
 >
-> Return to the helper sprite. Broadcast `update`{:class="block3events"} at the end of its buy script so the Stage recalculates the rate after every purchase.
+> Broadcast `update`{:class="block3events"} at the end of the helper's buy script so the Stage recalculates the rate after every purchase.
+>
+> <p align="center"><img src="images/chef.png" alt="Chef sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when this sprite clicked
