@@ -24,6 +24,7 @@ Add equipment the player can unlock to make every click worth more.
 > when green flag clicked
 > set [pizzas v] to (0)
 > +set [pizzas per click v] to (1)
+> broadcast (start v)
 > ```
 
 > [!TASK]
@@ -75,12 +76,12 @@ Nothing changes yet, because `pizzas per click`{:class="block3variables"} is sti
 
 > [!TASK]
 >
-> Set up the equipment on the green flag: make it not draggable, switch to the plain costume, and hide it.
+> Set up the equipment when it receives `start`{:class="block3events"}: make it not draggable, switch to the plain costume, and hide it.
 >
 > <p align="center"><img src="images/cutter.png" alt="Cutter sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
+> when I receive [start v]
 > set drag mode [not draggable v]
 > switch costume to (cutter v)
 > hide
@@ -93,7 +94,7 @@ Nothing changes yet, because `pizzas per click`{:class="block3variables"} is sti
 > The cutter costs 25 of the score variable, so it appears when the player has more than `24`{:class="block3operators"}. Use bigger numbers to make later equipment more expensive.
 >
 > ```blocks3
-> when green flag clicked
+> when I receive [start v]
 > set drag mode [not draggable v]
 > switch costume to (cutter v)
 > hide

@@ -51,6 +51,7 @@ Add a second, more powerful helper that makes five pizzas per second instead of 
 > +set [grannies v] to (0)
 > +set [granny price v] to (100)
 > update pizzas per second :: custom
+> broadcast (start v)
 > forever
 > wait (1) seconds
 > change [pizzas v] by (pizzas per second)

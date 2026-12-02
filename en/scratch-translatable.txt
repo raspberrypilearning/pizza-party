@@ -16,6 +16,8 @@ update pizzas per second
 
 update
 
+start
+
 grannies
 
 granny price

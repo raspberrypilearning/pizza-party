@@ -49,6 +49,7 @@ Add a helper that makes pizzas every second, even when the player stops clicking
 > +set [chefs v] to (0)
 > +set [chef price v] to (50)
 > +set [pizzas per second v] to (0)
+> broadcast (start v)
 > ```
 
 Click the green flag. The new readouts should show `chefs`{:class="block3variables"} as 0, `chef price`{:class="block3variables"} as 50, and `pizzas per second`{:class="block3variables"} as 0.
@@ -162,7 +163,7 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 
 > [!TASK]
 >
-> Finish the green flag script with the game's clock. Replace `set pizzas per second to 0`{:class="block3variables"} with your `update pizzas per second`{:class="block3custom"} block. Then add a `forever`{:class="block3control"} loop that adds the current `pizzas per second`{:class="block3variables"} rate to the score every second.
+> Finish the green flag script with the game's clock. Replace `set pizzas per second to 0`{:class="block3variables"} with your `update pizzas per second`{:class="block3custom"} block. Then, after `broadcast (start)`{:class="block3events"}, add a `forever`{:class="block3control"} loop that adds the current `pizzas per second`{:class="block3variables"} rate to the score every second.
 >
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
@@ -173,6 +174,7 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 > set [chefs v] to (0)
 > set [chef price v] to (50)
 > +update pizzas per second :: custom
+> broadcast (start v)
 > +forever
 > wait (1) seconds
 > change [pizzas v] by (pizzas per second)

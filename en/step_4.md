@@ -35,7 +35,7 @@ Build on the cutter prototype with two more upgrades that make every click worth
 > <p align="center"><img src="images/rolling_pin.png" alt="Rolling pin sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
+> when I receive [start v]
 > set drag mode [not draggable v]
 > switch costume to (rolling_pin v)
 > hide
@@ -86,7 +86,7 @@ Click until the score reaches 500. The rolling pin appears; click it to buy it a
 > <p align="center"><img src="images/oven.png" alt="Oven sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
+> when I receive [start v]
 > set drag mode [not draggable v]
 > switch costume to (oven v)
 > hide
@@ -115,8 +115,7 @@ Click until the score reaches 3000. Buy the oven and check that its green-tick c
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [not draggable v]
+> when I receive [start v]
 > +wait until <<(pizzas) > (10000)> and <(pizzas per click) = (24)>>
 > start sound (Win v)
 > say [You Win!] for (2) seconds
