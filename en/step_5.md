@@ -40,6 +40,8 @@ Add a helper that makes pizzas every second, even when the player stops clicking
 >
 > ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
 >
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
 > ```blocks3
 > when green flag clicked
 > set [pizzas v] to (0)
@@ -119,6 +121,8 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 >
 > ![The Make a Block button in the My Blocks palette.](images/make-a-block.png)
 >
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
 > ```blocks3
 > define update pizzas per second
 > set [pizzas per second v] to (chefs)
@@ -130,9 +134,11 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 
 > [!TASK]
 >
-> Still on the Stage, add a script that runs the new block whenever a helper asks for the rate to be updated.
+> Add a script that runs the new block whenever a helper asks for the rate to be updated.
 >
 > In the `when I receive`{:class="block3events"} block, open the message menu, choose **New message**, and name it `update`{:class="block3events"}.
+>
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when I receive (update v)
@@ -154,7 +160,9 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 
 > [!TASK]
 >
-> On the Stage, finish the green flag script with the game's clock. Every second, it adds the current `pizzas per second`{:class="block3variables"} rate to the score.
+> Finish the green flag script with the game's clock. Every second, it adds the current `pizzas per second`{:class="block3variables"} rate to the score.
+>
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when green flag clicked

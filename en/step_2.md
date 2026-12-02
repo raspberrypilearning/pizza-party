@@ -122,6 +122,8 @@ Click your sprite. Your score variable goes up.
 >
 > ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
 >
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
 > ```blocks3
 > when green flag clicked
 > set [pizzas v] to (0)
