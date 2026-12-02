@@ -26,7 +26,7 @@ Add something to click and a score that goes up when you click it.
 
 > [!TASK]
 >
-> Make a score variable and give it a sensible plural name, such as `pizzas`, `coins`, `goals`, or `stars`. Tick it so the player can see their score.
+> Make a score variable and give it a sensible plural name, such as `pizzas`{:class="block3variables"}, `coins`{:class="block3variables"}, `goals`{:class="block3variables"}, or `stars`{:class="block3variables"}. Tick it so the player can see their score.
 >
 > The demo blocks use `pizzas`{:class="block3variables"}. If you choose another name, use your variable wherever you see `pizzas`{:class="block3variables"}.
 >
@@ -97,35 +97,39 @@ Click your sprite. Your score variable goes up.
 
 > [!TASK]
 >
+> Click the **Stage** and reset the score on the green flag. Then `broadcast (start)`{:class="block3events"}, so other scripts know the score has been reset. In the `broadcast`{:class="block3events"} block, open the message menu, choose **New message**, and name it `start`{:class="block3events"}.
+>
+> ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
+>
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
+> ```blocks3
+> when green flag clicked
+> set [pizzas v] to (0)
+> broadcast (start v)
+> ```
+
+> [!TASK]
+>
 > Add the `Win`{:class="block3sound"} sound to your clicker sprite.
 
 > [!TASK]
 >
-> Add the **win condition** to the same script. It waits until the score is high enough, then celebrates.
+> Add the **win condition** as a new script that runs when the sprite receives `start`{:class="block3events"}. It waits until the score is high enough, then celebrates.
+>
+> <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [not draggable v]
-> +wait until <(pizzas) > (10000)>
-> +start sound (Win v)
-> +say [You Win!] for (2) seconds
-> +stop [all v]
+> when I receive [start v]
+> wait until <(pizzas) > (10000)>
+> start sound (Win v)
+> say [You Win!] for (2) seconds
+> stop [all v]
 > ```
 
 > [!TIP]
 >
 > A **win condition** is the rule that decides when a player has completed or won a game.
-
-> [!TASK]
->
-> Click the `Stage`{:class="block3looks"} and reset the score on the green flag.
->
-> ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
->
-> ```blocks3
-> when green flag clicked
-> set [pizzas v] to (0)
-> ```
 
 > [!TASK]
 >
