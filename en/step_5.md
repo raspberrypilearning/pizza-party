@@ -82,7 +82,7 @@ Click the green flag. The new readouts should show `chefs`{:class="block3variabl
 > +set [chef price v] to (round ((chef price) * (1.15)))
 > ```
 
-The first helper costs 50 pizzas. After buying it, `chefs`{:class="block3variables"} should be 1 and `chef price`{:class="block3variables"} should be 58.
+The first helper costs 50 pizzas. After buying it, `chefs`{:class="block3variables"} should be 1 and `chef price`{:class="block3variables"} should be 57.
 
 > [!TIP]
 >
