@@ -30,7 +30,7 @@ Build on the cutter prototype with two more upgrades that make every click worth
 
 > [!TASK]
 >
-> Update the copied scripts for the rolling pin. It costs 500 and sets `pizzas per click`{:class="block3variables"} to `6`{:class="block3variables"}.
+> Update the copied scripts for the rolling pin. It costs 500 and adds `4`{:class="block3variables"} to `pizzas per click`{:class="block3variables"}.
 >
 > <p align="center"><img src="images/rolling_pin.png" alt="Rolling pin sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
@@ -50,7 +50,7 @@ Build on the cutter prototype with two more upgrades that make every click worth
 > if <<(costume [number v]) = (1)> and <(pizzas) > (499)>> then
 > start sound (Tada v)
 > change [pizzas v] by (-500)
-> set [pizzas per click v] to (6)
+> change [pizzas per click v] by (4)
 > next costume
 > end
 > ```
@@ -81,7 +81,7 @@ Click until the score reaches 500. The rolling pin appears; click it to buy it a
 
 > [!TASK]
 >
-> Update the copied scripts for the oven. It costs 3000 and sets `pizzas per click`{:class="block3variables"} to `24`{:class="block3variables"}.
+> Update the copied scripts for the oven. It costs 3000 and adds `18`{:class="block3variables"} to `pizzas per click`{:class="block3variables"}.
 >
 > <p align="center"><img src="images/oven.png" alt="Oven sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
@@ -101,16 +101,16 @@ Click until the score reaches 500. The rolling pin appears; click it to buy it a
 > if <<(costume [number v]) = (1)> and <(pizzas) > (2999)>> then
 > start sound (Tada v)
 > change [pizzas v] by (-3000)
-> set [pizzas per click v] to (24)
+> change [pizzas per click v] by (18)
 > next costume
 > end
 > ```
 
-Click until the score reaches 3000. Buy the oven and check that its green-tick costume appears and each click is worth 24. Later, helpers can also earn the final pizza needed to unlock equipment; the speech bubble makes it clear what the alert means.
+Click until the score reaches 3000. Buy the oven and check that its green-tick costume appears. With all three pieces of equipment, each click is worth 24.
 
 > [!TASK]
 >
-> To win, make it so a player needs to get all the upgrades. On your main clicker sprite, update the `wait until`{:class="block3control"} so the player needs a high score **and** all the equipment (which sets `pizzas per click`{:class="block3variables"} to `24`{:class="block3variables"} in the demo project).
+> To win, make it so a player needs to get all the upgrades. On your main clicker sprite, update the `wait until`{:class="block3control"} so the player needs a high score **and** all the equipment (in the demo project, all three together make `pizzas per click`{:class="block3variables"} equal `24`{:class="block3variables"}).
 >
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >

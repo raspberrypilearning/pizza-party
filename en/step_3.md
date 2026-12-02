@@ -113,7 +113,7 @@ Nothing changes yet, because `pizzas per click`{:class="block3variables"} is sti
 
 > [!TASK]
 >
-> Make it buyable. Check that the cutter is still wearing its first costume and that the player has at least 25 pizzas. Subtract its price, upgrade the player's clicks, then switch to the "bought" costume. The costume remembers that it has been bought, so later clicks do nothing.
+> Make it buyable. Check that the cutter is still wearing its first costume and that the player has at least 25 pizzas. Subtract its price, add `1`{:class="block3variables"} to `pizzas per click`{:class="block3variables"}, then switch to the "bought" costume. Using `change`{:class="block3variables"} rather than `set`{:class="block3variables"} lets upgrades add up in any order. The costume remembers that it has been bought, so later clicks do nothing.
 >
 > <p align="center"><img src="images/cutter.png" alt="Cutter sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
@@ -122,7 +122,7 @@ Nothing changes yet, because `pizzas per click`{:class="block3variables"} is sti
 > if <<(costume [number v]) = (1)> and <(pizzas) > (24)>> then
 > start sound (Tada v)
 > change [pizzas v] by (-25)
-> set [pizzas per click v] to (2)
+> change [pizzas per click v] by (1)
 > next costume
 > end
 > ```
