@@ -12,7 +12,7 @@ Add a helper that makes pizzas every second, even when the player stops clicking
 
 > [!TASK]
 >
-> Select the helper and use the **Size** box below the Stage to make it fit. The demo project's chef is 44% size.
+> Select the helper and use the **Size** box below the Stage to make it fit. The demo project's chef is 30% size.
 >
 > Drag it to an empty part of the Stage where it will not cover the score or equipment. The demo project puts the chef on the right.
 

@@ -12,7 +12,7 @@ Add a second, more powerful helper that makes five pizzas per second instead of 
 
 > [!TASK]
 >
-> Use the **Size** box below the Stage to resize the second helper, then drag it into a clear position. The demo project's granny is 49% size and sits below the chef on the right.
+> Use the **Size** box below the Stage to resize the second helper, then drag it into a clear position. The demo project's granny is 30% size and sits below the chef on the right.
 
 > [!TASK]
 >
