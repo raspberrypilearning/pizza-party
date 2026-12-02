@@ -1,11 +1,13 @@
-# default-project-template
+# Pizza party
 
-![default-project-template](banner.png)
+![Pizza party](banner.png)
 
-Find the project online at [projects.raspberrypi.org/en/projects/default-project-template](https://projects.raspberrypi.org/en/projects/default-project-template)
+Make a pizza-clicker game in this Code Club arcade project.
 
-## Resources
-For project materials and solutions, see [en/resources](https://github.com/raspberrypilearning/default-project-template/tree/master/en/resources) and [en/solutions](https://github.com/raspberrypilearning/default-project-template/tree/master/en/solutions).
+Find the project online at [projects.raspberrypi.org/en/projects/pizza-party](https://projects.raspberrypi.org/en/projects/pizza-party)
+
+## Solutions
+For the finished project, see [en/solutions](https://github.com/raspberrypilearning/pizza-party/tree/master/en/solutions).
 
 ## Contributing
 See [CONTRIBUTING.md](CONTRIBUTING.md)
