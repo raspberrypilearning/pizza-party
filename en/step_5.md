@@ -12,7 +12,7 @@ Add a helper that makes pizzas every second, even when the player stops clicking
 
 > [!TASK]
 >
-> Select the helper and use the **Size** box below the Stage to make it fit. The demo project's chef is `30`% size.
+> Select the helper and use the **Size** box below the Stage to make it fit. The demo project's chef is 30% size.
 >
 > Drag it to an empty part of the Stage where it will not cover the score or equipment. The demo project puts the chef on the right.
 
@@ -34,11 +34,13 @@ Add a helper that makes pizzas every second, even when the player stops clicking
 
 > [!TASK]
 >
-> Click the `Stage`{:class="block3looks"} and give starting values to the helper variables on the green flag.
+> Click the **Stage** and give starting values to the helper variables on the green flag.
 >
-> The first helper costs `50`, so the cutter still unlocks first at `25`.
+> The first helper costs 50, so the cutter still unlocks first at 25.
 >
 > ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
+>
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when green flag clicked
@@ -47,15 +49,16 @@ Add a helper that makes pizzas every second, even when the player stops clicking
 > +set [chefs v] to (0)
 > +set [chef price v] to (50)
 > +set [pizzas per second v] to (0)
+> broadcast (start v)
 > ```
 
-Click the green flag. The new readouts should show `chefs 0`, `chef price 50`, and `pizzas per second 0`.
+Click the green flag. The new readouts should show `chefs`{:class="block3variables"} as 0, `chef price`{:class="block3variables"} as 50, and `pizzas per second`{:class="block3variables"} as 0.
 
 > [!TASK]
 >
 > On the helper sprite, start its buy script. Clicking the helper spends its current price and hires one helper.
 >
-> The `change`{:class="block3variables"} block needs a negative number to spend pizzas. `0 - chef price` turns the price into that negative number.
+> The `change`{:class="block3variables"} block needs a negative number to spend pizzas. `0 - chef price`{:class="block3operators"} turns the price into that negative number.
 >
 > <p align="center"><img src="images/chef.png" alt="Chef sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
@@ -70,7 +73,7 @@ Click the green flag. The new readouts should show `chefs 0`, `chef price 50`, a
 >
 > Add a block to make the next helper cost about 15% more.
 >
-> Multiplying by `1.15` adds 15% to the old price. `round`{:class="block3operators"} keeps the new price as a whole number.
+> Multiplying by `1.15`{:class="block3operators"} adds 15% to the old price. `round`{:class="block3operators"} keeps the new price as a whole number.
 >
 > ```blocks3
 > when this sprite clicked
@@ -80,7 +83,7 @@ Click the green flag. The new readouts should show `chefs 0`, `chef price 50`, a
 > +set [chef price v] to (round ((chef price) * (1.15)))
 > ```
 
-The first helper costs 50 pizzas. After buying it, `chefs` should be `1` and `chef price` should be `58`.
+The first helper costs 50 pizzas. After buying it, `chefs`{:class="block3variables"} should be 1 and `chef price`{:class="block3variables"} should be 57.
 
 > [!TIP]
 >
@@ -90,7 +93,7 @@ The first helper costs 50 pizzas. After buying it, `chefs` should be `1` and `ch
 >
 > Make the helper appear only when the player can afford the current price.
 >
-> Scratch has no `greater than or equal to` block. Because the score uses whole numbers, checking for `pizzas > chef price - 1` does the same thing.
+> Scratch has no `greater than or equal to`{:class="block3operators"} block. Because the score uses whole numbers, checking for `pizzas > chef price - 1`{:class="block3operators"} does the same thing.
 >
 > <p align="center"><img src="images/chef.png" alt="Chef sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
@@ -111,13 +114,15 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 
 > [!TASK]
 >
-> Click the `Stage`{:class="block3looks"}. In `My Blocks`{:class="block3custom"}, click **Make a Block**, name it `update pizzas per second`{:class="block3custom"}, and build its definition.
+> Click the **Stage**. In `My Blocks`{:class="block3custom"}, click **Make a Block**, name it `update pizzas per second`{:class="block3custom"}, and build its definition.
 >
 > Each chef makes one pizza per second, so the rate is the same as the number stored in `chefs`{:class="block3variables"}.
 >
 > ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
 >
 > ![The Make a Block button in the My Blocks palette.](images/make-a-block.png)
+>
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > define update pizzas per second
@@ -130,9 +135,11 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 
 > [!TASK]
 >
-> Still on the Stage, add a script that runs the new block whenever a helper asks for the rate to be updated.
+> Add a script that runs the new block whenever a helper asks for the rate to be updated.
 >
-> In the `when I receive`{:class="block3events"} block, open the message menu, choose **New message**, and name it `update`.
+> In the `when I receive`{:class="block3events"} block, open the message menu, choose **New message**, and name it `update`{:class="block3events"}.
+>
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when I receive (update v)
@@ -141,7 +148,9 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 
 > [!TASK]
 >
-> Return to the helper sprite. Broadcast `update` at the end of its buy script so the Stage recalculates the rate after every purchase.
+> Broadcast `update`{:class="block3events"} at the end of the helper's buy script so the Stage recalculates the rate after every purchase.
+>
+> <p align="center"><img src="images/chef.png" alt="Chef sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when this sprite clicked
@@ -154,7 +163,9 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 
 > [!TASK]
 >
-> On the Stage, finish the green flag script with the game's clock. Every second, it adds the current `pizzas per second`{:class="block3variables"} rate to the score.
+> Finish the green flag script with the game's clock. Replace `set pizzas per second to 0`{:class="block3variables"} with your `update pizzas per second`{:class="block3custom"} block. Then, after `broadcast (start)`{:class="block3events"}, add a `forever`{:class="block3control"} loop that adds the current `pizzas per second`{:class="block3variables"} rate to the score every second.
+>
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when green flag clicked
@@ -162,8 +173,9 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 > set [pizzas per click v] to (1)
 > set [chefs v] to (0)
 > set [chef price v] to (50)
-> update pizzas per second :: custom
-> forever
+> +update pizzas per second :: custom
+> broadcast (start v)
+> +forever
 > wait (1) seconds
 > change [pizzas v] by (pizzas per second)
 > end
@@ -173,6 +185,6 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 >
 > A regular moment when a game updates its numbers is called a **tick**. This clicker has one tick every second.
 
-Click the green flag, earn 50 pizzas, and buy one helper. Check that `chefs` becomes `1` and `pizzas per second` becomes `1`, then stop clicking. The score should rise by one every second.
+Click the green flag, earn 50 pizzas, and buy one helper. Check that `chefs`{:class="block3variables"} becomes 1 and `pizzas per second`{:class="block3variables"} becomes 1, then stop clicking. The score should rise by one every second.
 
 The helper is a repeatable upgrade. When the score reaches its new price, the same sprite appears again so the player can hire another one.
