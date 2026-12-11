@@ -6,7 +6,7 @@ Voeg apparatuur toe die de speler kan vrijspelen, zodat elke klik meer waarde he
 >
 > Maak een variabele aan met de naam `pizza's per klik`{:class="block3variables"}. Dit is hoeveel één klik toevoegt aan de score van het demoproject.
 >
-> Als je scorevariabele niet `pizza's`{:class="block3variables"} heet, geef deze variabele dan een overeenkomende naam, zoals `munten per klik` of `goals per klik`.
+> Als je score variabele niet `pizza's`{:class="block3variables"} is, geef deze variabele dan een overeenkomende naam, zoals `munten per klik`{:class="block3variables"} of `doelpunten per klik`{:class="block3variables"}.
 
 > [!TIP]
 >
@@ -14,32 +14,35 @@ Voeg apparatuur toe die de speler kan vrijspelen, zodat elke klik meer waarde he
 
 > [!TASK]
 >
-> Klik op het `Speelveld`{:class="block3looks"} en stel `pizzas per klik`{:class="block3variables"} in op `1` wanneer op groene vlag wordt geklikt, zodat er bij elke klik altijd minstens één pizza wordt toegevoegd.
+> Klik op het **Speelveld** en zet `pizza's per klik`{:class="block3variables"} op `1`{:class="block3variables"} bij de groene vlag, zodat een klik er ten minste één toevoegt.
 >
 > ![Het speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
 >
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
 > ```blocks3
 > when green flag clicked
-> set [pizza's v] to (0)
-> +set [pizza's per klik v] to (1)
+> set [pizzas v] to (0)
+> +set [pizzas per click v] to (1)
+> broadcast (start v)
 > ```
 
 > [!TASK]
 >
-> Zorg ervoor dat bij je hoofdclicker-sprite elke klik de variabele waarde gebruikt in plaats van een vaste waarde van `1`.
+> Laat elke klik op de sprite de variabele te gebruiken in plaats van een vaste `1`{:class="block3variables"}.
 >
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when this sprite clicked
 > start sound (Tennis Hit v)
-> +change [pizza's v] by (pizza's per klik)
+> +change [pizzas v] by (pizzas per click)
 > change size by (10)
 > wait (0.05) seconds
 > change size by (-10)
 > ```
 
-Er verandert nog niets, want `pizza's per klik`{:class="block3variables"} is nog steeds `1`. De apparatuur zal het vermeerderen.
+Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog steeds 1 is. De apparatuur zal het vermeerderen.
 
 > [!TASK]
 >
@@ -73,14 +76,14 @@ Er verandert nog niets, want `pizza's per klik`{:class="block3variables"} is nog
 
 > [!TASK]
 >
-> Stel de apparatuur in op wanneer op groene vlag wordt geklikt: maak deze niet sleepbaar, schakel over naar het originele uiterlijk en verberg deze.
+> Stel de uitrusting in wanneer het `start`{:class="block3events"} ontvangen wordt: maak het niet sleepbaar, verander naar het normale uiterlijk en verberg het.
 >
 > <p align="center"><img src="images/cutter.png" alt="Cutter sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [niet sleepbaar v]
-> switch costume to (snijder v)
+> when I receive [start v]
+> set drag mode [not draggable v]
+> switch costume to (cutter v)
 > hide
 > ```
 
@@ -88,17 +91,17 @@ Er verandert nog niets, want `pizza's per klik`{:class="block3variables"} is nog
 >
 > Zorg ervoor dat de apparatuur pas verschijnt wanneer de speler het zich kan veroorloven. Het geluid en de tekstballon vertellen de speler wat er zojuist is verschenen.
 >
-> De snijder kost '25' punten van de scorevariabele, dus hij verschijnt wanneer de speler meer dan '24' punten heeft. Gebruik hogere getallen om latere apparatuur duurder te maken.
+> De snijder kost 25 van de score variabele, dus verschijnt het wanneer de speler meer dan `24`{:class="block3operators"} heeft. Gebruik hogere getallen om latere apparatuur duurder te maken.
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [niet sleepbaar v]
-> switch costume to (snijder v)
+> when I receive [start v]
+> set drag mode [not draggable v]
+> switch costume to (cutter v)
 > hide
-> +wait until <(pizza's) > (24)>
+> +wait until <(pizzas) > (24)>
 > +show
 > +start sound (Alert v)
-> +say [Nieuwe apparatuur ontgrendeld!] for (2) seconds
+> +say [New equipment unlocked!] for (2) seconds
 > ```
 
 > [!TIP]
@@ -111,16 +114,16 @@ Er verandert nog niets, want `pizza's per klik`{:class="block3variables"} is nog
 
 > [!TASK]
 >
-> Maak het koopbaar. Controleer of de pizzasnijder nog steeds zijn eerste uiterlijk heeft en of de speler minstens '25' pizza's heeft. Trek de prijs ervan af, upgrade de clicks van de speler en schakel vervolgens over naar het 'gekochte' uiterlijk. Het uiterlijk onthoudt dat het is gekocht, dus latere clicks hebben geen effect.
+> Maak het koopbaar. Controleer of de snijder nog steeds zijn eerste uiterlijk draagt en dat de speler ten minste 25 pizza's heeft. Trek de prijs af, voeg `1`{:class="block3variables"} toe aan `pizza's per klik`{:class="block3variables"}, verander daarna naar het "gekocht" uiterlijk. Gebruik van `verander`{:class="block3variables"} in plaats van `maak`{:class="block3variables"} laat upgrades in elke volgorde optellen. Het uiterlijk onthoudt dat het is gekocht, dus latere clicks hebben geen effect.
 >
 > <p align="center"><img src="images/cutter.png" alt="Cutter sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [number v]) = (1)> and <(pizza's) > (24)>> then
+> if <<(costume [number v]) = (1)> and <(pizzas) > (24)>> then
 > start sound (Tada v)
-> change [pizza's v] by (-25)
-> set [pizza's per klik v] to (2)
+> change [pizzas v] by (-25)
+> change [pizzas per click v] by (1)
 > next costume
 > end
 > ```

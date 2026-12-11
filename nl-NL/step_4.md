@@ -12,7 +12,7 @@ Bouw voort op het prototype van de snijder met twee extra upgrades die elke klik
 
 > [!TASK]
 >
-> Gebruik het vakje **Grootte** onder het Speelveld om de deegroller te vergroten of verkleinen en sleep hem vervolgens naast de snijder. De deegroller van het demoproject heeft een grootte van `30`%.
+> Gebruik het vakje **Grootte** onder het Speelveld om de deegroller te vergroten of verkleinen en sleep hem vervolgens naast de snijder. De deegroller van het demoproject heeft een grootte van 30%.
 
 > [!TASK]
 >
@@ -30,27 +30,27 @@ Bouw voort op het prototype van de snijder met twee extra upgrades die elke klik
 
 > [!TASK]
 >
-> Werk de gekopieerde scripts voor de deegroller bij. Deze kost `500` en zet `pizza's per klik`{:class="block3variables"} op `6`.
+> Werk de gekopieerde scripts voor de deegroller bij. Het kost 500 en voegt `4`{:class="block3variables"} toe aan `pizza's per klik`{:class="block3variables"}.
 >
 > <p align="center"><img src="images/rolling_pin.png" alt="Rolling pin sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [niet sleepbaar v]
-> switch costume to (deegroller v)
+> when I receive [start v]
+> set drag mode [not draggable v]
+> switch costume to (rolling_pin v)
 > hide
-> wait until <(pizza's) > (499)>
+> wait until <(pizzas) > (499)>
 > show
 > start sound (Alert v)
-> say [Nieuwe apparatuur ontgrendeld!] for (2) seconds
+> say [New equipment unlocked!] for (2) seconds
 > ```
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [nummer v]) = (1)> and <(pizza's) > (499)>> then
+> if <<(costume [number v]) = (1)> and <(pizzas) > (499)>> then
 > start sound (Tada v)
-> change [pizza's v] by (-500)
-> set [pizza's per klik v] to (6)
+> change [pizzas v] by (-500)
+> change [pizzas per click v] by (4)
 > next costume
 > end
 > ```
@@ -81,46 +81,45 @@ Klik door tot de score 500 is. De deegroller verschijnt; klik erop om hem te kop
 
 > [!TASK]
 >
-> Werk de gekopieerde scripts voor de oven bij. Deze kost `3000` en zet `pizza's per klik`{:class="block3variables"} op `24`.
+> Werk de gekopieerde scripts voor de oven bij. Het kost 3000 en voegt `18`{:class="block3variables"} toe aan `pizza's per klik`{:class="block3variables"}.
 >
 > <p align="center"><img src="images/oven.png" alt="Oven sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [niet sleepbaar v]
+> when I receive [start v]
+> set drag mode [not draggable v]
 > switch costume to (oven v)
 > hide
-> wait until <(pizza's) > (2999)>
+> wait until <(pizzas) > (2999)>
 > show
 > start sound (Alert v)
-> say [Nieuwe apparatuur ontgrendeld!] for (2) seconds
+> say [New equipment unlocked!] for (2) seconds
 > ```
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [nummer v]) = (1)> and <(pizza's) > (2999)>> then
+> if <<(costume [number v]) = (1)> and <(pizzas) > (2999)>> then
 > start sound (Tada v)
-> change [pizza's v] by (-3000)
-> set [pizza's per klik v] to (24)
+> change [pizzas v] by (-3000)
+> change [pizzas per click v] by (18)
 > next costume
 > end
 > ```
 
-Klik door tot de score 3000 is. Koop de oven en controleer of het groene vinkje verschijnt en of elke klik 24 punten waard is. Later kunnen helpers ook de laatste pizza verdienen die nodig is om apparatuur vrij te spelen; in het tekstballonnetje wordt duidelijk wat de melding betekent.
+Klik door tot de score 3000 is. Koop de oven en controleer of het groene vinkje-uiterlijk verschijnt. Met alle drie de apparaten is elke klik 24 punten waard.
 
 > [!TASK]
 >
-> Om te winnen, moet een speler alle upgrades zien te bemachtigen. Update in je hoofdklik-sprite de `wacht tot`{:class="block3control"} zodat de speler een hoge score **en** alle apparatuur nodig heeft (waardoor `pizza's per klik`{:class="block3variables"} in het demoproject op `24` wordt ingesteld).
+> Om te winnen, moet een speler alle upgrades zien te bemachtigen. Werk de `wacht tot`{:class="block3control"} bij van je belangrijkste klikker sprite, zodat de speler een hoge score **en** alle apparatuur nodig heeft (in het demo-project, alle drie samen maken `pizzas per klik`{:class="block3variables"} gelijk aan `24`{:class="block3variables"}).
 >
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [niet sleepbaar v]
-> +wait until <<(pizza's) > (10000)> and <(pizza's per klik) = (24)>>
+> when I receive [start v]
+> +wait until <<(pizzas) > (10000)> and <(pizzas per click) = (24)>>
 > start sound (Win v)
-> say [Je hebt gewonnen!] for (2) seconds
-> stop [alle v]
+> say [You Win!] for (2) seconds
+> stop [all v]
 > ```
 
 Koop alle drie de apparaten. Het winstbericht verschijnt nu pas als het demoproject volledig is ingericht.
