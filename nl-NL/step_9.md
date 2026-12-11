@@ -25,7 +25,7 @@ Geef je helpers een kleine pulsering, zodat het lijkt alsof hard aan het werk zi
 
 > [!TASK]
 >
-> Voeg hetzelfde script toe aan je andere helper door het naar die helper te slepen in de sprite-lijst. Als die helper een andere grootte heeft, verander dan het getal in `maak grootte `{:class="block3looks"}.
+> Voeg hetzelfde script toe aan je andere helper door het naar die helper te slepen in de sprite-lijst. Als die helper een andere grootte heeft, verander dan het getal in `maak grootte`{:class="block3looks"}.
 
 Klik op de groene vlag. Elke helper moet in totaal met 10 groeien, met 10 krimpen en terugkeren naar zijn oorspronkelijke grootte voordat de volgende pulsering wordt gegeven. Laat het spel draaien en controleer of de helpers blijven pulseren terwijl de score elke seconde blijft stijgen. Stop het spel midden in een beweging en start het opnieuw: de helpers zouden dan weer hun normale grootte moeten hebben.
 
@@ -34,3 +34,14 @@ Klik op de groene vlag. Elke helper moet in totaal met 10 groeien, met 10 krimpe
 > Kleine animaties die een spel levendiger maken zonder de regels te veranderen, maken deel uit van **spelgevoel**, ook wel **juice** genoemd.
 
 > [!SAVE]
+
+***
+Dit project werd vertaald door vrijwilligers:
+
+[name]
+
+[name]
+
+[name]
+
+Dankzij vrijwilligers kunnen we mensen over de hele wereld de kans geven om in hun eigen taal te leren. Jij kunt ons helpen meer mensen te bereiken door vrijwillig te starten met vertalen - meer informatie op [rpf.io/translate](https://rpf.io/translate).

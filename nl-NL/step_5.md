@@ -93,7 +93,7 @@ De eerste helper kost 50 pizza's. Na aankoop moet `chef-koks`{:class="block3vari
 >
 > Laat de helper alleen verschijnen als de speler de huidige prijs kan betalen.
 >
-> Scratch heeft geen `groter dan of gelijk aan` {:class="block3operators"} blok. Omdat de score gehele getallen gebruikt, controleert `pizza's > chefkok-prijs - 1`{:class="block3operators"} hetzelfde.
+> Scratch heeft geen `groter dan of gelijk aan`{:class="block3operators"} blok. Omdat de score gehele getallen gebruikt, controleert `pizza's > chefkok-prijs - 1`{:class="block3operators"} hetzelfde.
 >
 > <p align="center"><img src="images/chef.png" alt="Chef sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
