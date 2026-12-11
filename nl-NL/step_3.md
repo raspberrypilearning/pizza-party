@@ -22,8 +22,8 @@ Voeg apparatuur toe die de speler kan vrijspelen, zodat elke klik meer waarde he
 >
 > ```blocks3
 > when green flag clicked
-> set [pizzas v] to (0)
-> +set [pizzas per click v] to (1)
+> set [pizza's v] to (0)
+> +set [pizza's per klik v] to (1)
 > broadcast (start v)
 > ```
 
@@ -36,7 +36,7 @@ Voeg apparatuur toe die de speler kan vrijspelen, zodat elke klik meer waarde he
 > ```blocks3
 > when this sprite clicked
 > start sound (Tennis Hit v)
-> +change [pizzas v] by (pizzas per click)
+> +change [pizza's v] by (pizza's per klik)
 > change size by (10)
 > wait (0.05) seconds
 > change size by (-10)
@@ -83,7 +83,7 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 > ```blocks3
 > when I receive [start v]
 > set drag mode [not draggable v]
-> switch costume to (cutter v)
+> switch costume to (snijder v)
 > hide
 > ```
 
@@ -96,12 +96,12 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 > ```blocks3
 > when I receive [start v]
 > set drag mode [not draggable v]
-> switch costume to (cutter v)
+> switch costume to (snijder v)
 > hide
-> +wait until <(pizzas) > (24)>
+> +wait until <(pizza's) > (24)>
 > +show
 > +start sound (Alert v)
-> +say [New equipment unlocked!] for (2) seconds
+> +say [Nieuwe apparatuur ontgrendeld!] for (2) seconds
 > ```
 
 > [!TIP]
@@ -120,10 +120,10 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [number v]) = (1)> and <(pizzas) > (24)>> then
+> if <<(costume [number v]) = (1)> and <(pizza's) > (24)>> then
 > start sound (Tada v)
-> change [pizzas v] by (-25)
-> change [pizzas per click v] by (1)
+> change [pizza's v] by (-25)
+> change [pizza's per klik v] by (1)
 > next costume
 > end
 > ```

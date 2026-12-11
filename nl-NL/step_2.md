@@ -42,7 +42,7 @@ Voeg iets toe om op te klikken en een score die omhoog gaat wanneer je erop klik
 >
 > ```blocks3
 > when this sprite clicked
-> change [pizzas v] by (1)
+> change [pizza's v] by (1)
 > ```
 
 Klik op je sprite. Je scorevariabele gaat omhoog.
@@ -58,7 +58,7 @@ Klik op je sprite. Je scorevariabele gaat omhoog.
 > ```blocks3
 > when this sprite clicked
 > +start sound (Tennis Hit v)
-> change [pizzas v] by (1)
+> change [pizza's v] by (1)
 > ```
 
 > [!TIP]
@@ -74,7 +74,7 @@ Klik op je sprite. Je scorevariabele gaat omhoog.
 > ```blocks3
 > when this sprite clicked
 > start sound (Tennis Hit v)
-> change [pizzas v] by (1)
+> change [pizza's v] by (1)
 > +change size by (10)
 > +wait (0.05) seconds
 > +change size by (-10)
@@ -105,7 +105,7 @@ Klik op je sprite. Je scorevariabele gaat omhoog.
 >
 > ```blocks3
 > when green flag clicked
-> set [pizzas v] to (0)
+> set [pizza's v] to (0)
 > broadcast (start v)
 > ```
 
@@ -121,10 +121,10 @@ Klik op je sprite. Je scorevariabele gaat omhoog.
 >
 > ```blocks3
 > when I receive [start v]
-> wait until <(pizzas) > (10000)>
+> wait until <(pizza's) > (10000)>
 > start sound (Win v)
-> say [You Win!] for (2) seconds
-> stop [all v]
+> say [Je hebt gewonnen!] for (2) seconds
+> stop [alle v]
 > ```
 
 > [!TIP]

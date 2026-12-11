@@ -44,11 +44,11 @@ Voeg een helper toe die elke seconde pizza's maakt, zelfs als de speler stopt me
 >
 > ```blocks3
 > when green flag clicked
-> set [pizzas v] to (0)
-> set [pizzas per click v] to (1)
-> +set [chefs v] to (0)
-> +set [chef price v] to (50)
-> +set [pizzas per second v] to (0)
+> set [pizza's v] to (0)
+> set [pizza's per klik v] to (1)
+> +set [chef-koks v] to (0)
+> +set [chef-kok prijs v] to (50)
+> +set [pizza's per seconde v] to (0)
 > broadcast (start v)
 > ```
 
@@ -65,8 +65,8 @@ Klik op de groene vlag. De nieuwe uitlezingen zouden `chef-koks`{:class="block3v
 > ```blocks3
 > when this sprite clicked
 > start sound (Clang v)
-> change [pizzas v] by ((0) - (chef price))
-> change [chefs v] by (1)
+> change [pizza's v] by ((0) - (chef-kok prijs))
+> change [chef-koks v] by (1)
 > ```
 
 > [!TASK]
@@ -76,11 +76,11 @@ Klik op de groene vlag. De nieuwe uitlezingen zouden `chef-koks`{:class="block3v
 > Vermenigvuldigen met `1.15`{:class="block3operators"} voegt 15% toe aan de oude prijs. `afgerond`{:class="block3operators"} zorgt ervoor dat de nieuwe prijs een geheel getal blijft.
 >
 > ```blocks3
-> wanneer op deze sprite wordt geklikt
-> start geluid (Clang v)
-> verander [pizza's v] met ((0)-(chef-kok prijs))
-> verander [chef-koks v] met (1)
-> +maak [chef-kok prijs v] (afgerond ((chef-kok prijs) * 1.15)))
+> when this sprite clicked
+> start sound (Clang v)
+> change [pizza's v] by ((0) - (chef price))
+> change [chef-koks v] by (1)
+> +set [chef-kok prijs v] to (round ((chef-kok prijs) * (1.15)))
 > ```
 
 De eerste helper kost 50 pizza's. Na aankoop moet `chef-koks`{:class="block3variables"} 1 zijn en `chef-kok prijs`{:class="block3variables"} 57.
@@ -102,7 +102,7 @@ De eerste helper kost 50 pizza's. Na aankoop moet `chef-koks`{:class="block3vari
 > set drag mode [not draggable v]
 > hide
 > forever
-> if <(pizzas) > ((chef price) - (1))> then
+> if <(pizza's) > ((chef-kok prijs) - (1))> then
 > show
 > else
 > hide
@@ -126,7 +126,7 @@ Klik op de groene vlag en vervolgens op de hoofdsprite. De helper moet tot 49 pi
 >
 > ```blocks3
 > define update pizzas per second
-> set [pizzas per second v] to (chefs)
+> set [pizza's per seconde v] to (chef-koks)
 > ```
 
 > [!TIP]
@@ -142,8 +142,8 @@ Klik op de groene vlag en vervolgens op de hoofdsprite. De helper moet tot 49 pi
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when I receive (update v)
-> update pizzas per second :: custom
+> when I receive (bijwerken v)
+> bijwerken pizza's per seconde :: custom
 > ```
 
 > [!TASK]
@@ -155,10 +155,10 @@ Klik op de groene vlag en vervolgens op de hoofdsprite. De helper moet tot 49 pi
 > ```blocks3
 > when this sprite clicked
 > start sound (Clang v)
-> change [pizzas v] by ((0) - (chef price))
-> change [chefs v] by (1)
-> set [chef price v] to (round ((chef price) * (1.15)))
-> +broadcast (update v)
+> change [pizza's v] by ((0) - (chef-kok prijs))
+> change [chef-koks v] by (1)
+> set [chef-kok prijs v] to (round ((chef-kok prijs) * (1.15)))
+> +broadcast (bijwerken v)
 > ```
 
 > [!TASK]
@@ -169,15 +169,15 @@ Klik op de groene vlag en vervolgens op de hoofdsprite. De helper moet tot 49 pi
 >
 > ```blocks3
 > when green flag clicked
-> set [pizzas v] to (0)
-> set [pizzas per click v] to (1)
-> set [chefs v] to (0)
-> set [chef price v] to (50)
-> +update pizzas per second :: custom
+> set [pizza's v] to (0)
+> set [pizza's per klik v] to (1)
+> set [chef-koks v] to (0)
+> set [chef-kok prijs v] to (50)
+> +bijwerken pizza's per seconde :: custom
 > broadcast (start v)
 > +forever
 > wait (1) seconds
-> change [pizzas v] by (pizzas per second)
+> change [pizza's v] by (pizza's per seconde)
 > end
 > ```
 
