@@ -99,7 +99,7 @@ De eerste helper kost 50 pizza's. Na aankoop moet `chef-koks`{:class="block3vari
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [not draggable v]
+> set drag mode [niet sleepbaar v]
 > hide
 > forever
 > if <(pizza's) > ((chef-kok prijs) - (1))> then

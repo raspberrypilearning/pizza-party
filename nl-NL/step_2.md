@@ -92,7 +92,7 @@ Klik op je sprite. Je scorevariabele gaat omhoog.
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [not draggable v]
+> set drag mode [niet sleepbaar v]
 > ```
 
 > [!TASK]

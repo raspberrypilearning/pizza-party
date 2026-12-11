@@ -82,7 +82,7 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 >
 > ```blocks3
 > when I receive [start v]
-> set drag mode [not draggable v]
+> set drag mode [niet sleepbaar v]
 > switch costume to (snijder v)
 > hide
 > ```
@@ -95,7 +95,7 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 >
 > ```blocks3
 > when I receive [start v]
-> set drag mode [not draggable v]
+> set drag mode [niet sleepbaar v]
 > switch costume to (snijder v)
 > hide
 > +wait until <(pizza's) > (24)>
@@ -120,7 +120,7 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [number v]) = (1)> and <(pizza's) > (24)>> then
+> if <<(costume [nummer v]) = (1)> and <(pizza's) > (24)>> then
 > start sound (Tada v)
 > change [pizza's v] by (-25)
 > change [pizza's per klik v] by (1)
