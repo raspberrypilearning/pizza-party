@@ -4,7 +4,7 @@ Zorg dat je apparatuur beweegt, zodat de winkel levendig aanvoelt.
 
 > [!TASK]
 >
-> Voeg dit script toe aan je eerste apparaat. Het richt de sprite in de richting van `90` om horizontaal te beginnen en laat hem vervolgens de hele tijd heen en weer bewegen.
+> Voeg dit script toe aan je eerste apparaat. Het richt de sprite in de richting van `90`{:class="block3motion"} om horizontaal te beginnen en laat hem vervolgens de hele tijd heen en weer bewegen.
 >
 > <p align="center"><img src="images/cutter.png" alt="Cutter sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >

@@ -36,26 +36,29 @@ Voeg een tweede, krachtigere helper toe die vijf pizza's per seconde maakt in pl
 
 > [!TASK]
 >
-> Klik op het `Speelveld`{:class="block3looks"} en voeg beginwaarden voor de nieuwe variabelen toe. De tweede helper begint op `100` pizza's omdat zij vijf keer sneller werkt.
+> Klik op het **Speelveld** en voeg beginwaarden voor de nieuwe variabelen toe. De tweede helper begint op 100 pizza's omdat zij vijf keer sneller werkt.
 >
 > ![Het Speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
 >
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
 > ```blocks3
 > when green flag clicked
-> set [pizza's v] to (0)
-> set [pizza's per klik v] to (1)
-> set [chef-koks v] to (0)
-> set [chef-kok prijs v] to (50)
-> +set [oma's v] to (0)
-> +set [oma prijs v] to (100)
-> bijwerken pizza's per seconde :: custom
+> set [pizzas v] to (0)
+> set [pizzas per click v] to (1)
+> set [chefs v] to (0)
+> set [chef price v] to (50)
+> +set [grannies v] to (0)
+> +set [granny price v] to (100)
+> update pizzas per second :: custom
+> broadcast (start v)
 > forever
 > wait (1) seconds
-> change [pizza's v] by (pizza's per seconde)
+> change [pizzas v] by (pizzas per second)
 > end
 > ```
 
-Klik op de groene vlag. De nieuwe uitlezingen zouden `oma's 0` en `oma prijs 100` moeten weergeven.
+Klik op de groene vlag. De nieuwe uitlezingen moeten `oma's`{:class="block3variables"} als 0 en `oma prijs`{:class="block3variables"} als 100 tonen.
 
 > [!TASK]
 >
@@ -68,10 +71,10 @@ Klik op de groene vlag. De nieuwe uitlezingen zouden `oma's 0` en `oma prijs 100
 > ```blocks3
 > when this sprite clicked
 > start sound (Collect v)
-> change [pizza's v] by ((0) - (oma prijs))
-> change [oma's v] by (1)
-> set [goma prijs v] to (round ((oma prijs) * (1.15)))
-> broadcast (bijwerken v)
+> change [pizzas v] by ((0) - (granny price))
+> change [grannies v] by (1)
+> set [granny price v] to (round ((granny price) * (1.15)))
+> broadcast (update v)
 > ```
 
 > [!TASK]
@@ -82,10 +85,10 @@ Klik op de groene vlag. De nieuwe uitlezingen zouden `oma's 0` en `oma prijs 100
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [niet sleepbaar v]
+> set drag mode [not draggable v]
 > hide
 > forever
-> if <(pizza's) > ((oma prijs) - (1))> then
+> if <(pizzas) > ((granny price) - (1))> then
 > show
 > else
 > hide
@@ -97,22 +100,24 @@ Klik op de groene vlag en bouw je score op. De eerste helper moet verschijnen bi
 
 > [!TASK]
 >
-> Werk op het `Speelveld`{:class="block3looks"} de definitie van `bijwerken pizza's per seconde`{:class="block3custom"} bij.
+> Werk de `wijzig pizza's per seconde`{:class="block3custom"} definitie bij.
 >
-> Het aantal chef-koks is ook hun bijdrage, want ieder maakt één pizza per seconde. Elke oma maakt er vijf tegelijk, dus vermenigvuldig alleen `oma's`{:class="block3variables"} met `5`.
+> Het aantal chef-koks is ook hun bijdrage, want ieder maakt één pizza per seconde. Elke oma maakt er vijf tegelijk, dus vermenigvuldig alleen `oma's`{:class="block3variables"} met `5`{:class="block3operators"}.
 >
 > ![Het Speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
 >
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
 > ```blocks3
-> define bijwerken pizza's per seconde
-> set [pizza's per seconde v] to ((chef-koks) + ((oma's) * (5)))
+> define update pizzas per second
+> set [pizzas per second v] to ((chefs) + ((grannies) * (5)))
 > ```
 
 > [!TIP]
 >
 > Het afwegen van kosten en beloningen zodat elke upgrade de moeite waard aanvoelt, wordt **spelbalancering** genoemd.
 
-Koop een eerste helper en een oma. Het aantal pizza's per seconde moet 6 worden: één van de eerste helper en vijf van de oma. Stop met klikken en controleer of de score elke seconde met zes stijgt.
+Koop een eerste helper en een oma. `pizza's per seconde`{:class="block3variables"} moet 6 worden: één van de eerste helper en vijf van oma. Stop met klikken en controleer of de score elke seconde met zes stijgt.
 
 Je hebt nu een complete, eindeloze clicker: klikken, apparatuur en herhaalbare helpers die allemaal samenwerken.
 
