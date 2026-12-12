@@ -1,0 +1,125 @@
+## Ajouter plus d'équipement
+
+Développe le prototype du coupeur avec deux améliorations supplémentaires qui rendent chaque clic encore plus rentable.
+
+> [!TASK]
+>
+> Ajoute un rouleau à pâtisserie comme nouveau sprite.
+>
+> ![Le rouleau à pâtisserie du projet de démonstration.](images/rolling_pin.png)
+>
+> Utilise ton propre équipement, ou enregistre [le sprite du rouleau à pâtisserie](images/rolling-pin-sprite.png) et importe-le avec **Télécharger**.
+
+> [!TASK]
+>
+> Utilise la case **Taille** située sous la Scène pour redimensionner le rouleau à pâtisserie, puis fais-le glisser à côté du coupeur. The demo project's rolling pin is 30% size.
+
+> [!TASK]
+>
+> Ouvre l'onglet **Costumes** du rouleau à pâtisserie. Fais un clic droit sur son costume et choisis **dupliquer**, en gardant le costume simple en premier et le costume copié en second.
+>
+> Ajoute une coche verte au deuxième costume pour que le joueur puisse voir quand le rouleau à pâtisserie a été acheté.
+
+> [!TASK]
+>
+> Copie les deux scripts du coupeur sur le rouleau à pâtisserie en faisant glisser chaque script sur le rouleau à pâtisserie dans la liste des sprites. Ajoute également les sons `Alert`{:class="block3sound"} et `Tada`{:class="block3sound"}.
+>
+> > [!NOPRINT]
+> >
+> > ![Glisser des scripts de la zone de code sur un autre sprite pour les copier.](images/copy-equipment-scripts.gif)
+
+> [!TASK]
+>
+> Mets à jour les scripts copiés pour le rouleau à pâtisserie. It costs 500 and adds `4`{:class="block3variables"} to `pizzas per click`{:class="block3variables"}.
+>
+> <p align="center"><img src="images/rolling_pin.png" alt="Rolling pin sprite icon." width="96" height="96" style="object-fit: contain;"></p>
+>
+> ```blocks3
+> when I receive [start v]
+> set drag mode [not draggable v]
+> switch costume to (rolling_pin v)
+> hide
+> wait until <(pizzas) > (499)>
+> show
+> start sound (Alert v)
+> say [New equipment unlocked!] for (2) seconds
+> ```
+>
+> ```blocks3
+> when this sprite clicked
+> if <<(costume [number v]) = (1)> and <(pizzas) > (499)>> then
+> start sound (Tada v)
+> change [pizzas v] by (-500)
+> change [pizzas per click v] by (4)
+> next costume
+> end
+> ```
+
+Clique jusqu'à ce que le score atteigne 500. Le rouleau à pâtisserie apparaît ; clique dessus pour l’acheter et vérifie que son costume coche verte apparaît.
+
+> [!TASK]
+>
+> Ajoute un four comme nouveau sprite.
+>
+> ![Le four du projet de démonstration.](images/oven.png)
+>
+> Utilise ton propre équipement, ou enregistre [le sprite du four](images/oven-sprite.png) et importe-le avec **Télécharger**.
+
+> [!TASK]
+>
+> Redimensionne le four et fais-le glisser à côté des autres équipements. The demo project's oven is 17% size.
+
+> [!TASK]
+>
+> Ouvre l'onglet **Costumes** du four. Fais un clic droit sur son costume et choisis **dupliquer**, en gardant le costume simple en premier et le costume copié en second.
+>
+> Ajoute une coche verte au deuxième costume pour que le joueur puisse voir quand le four a été acheté.
+
+> [!TASK]
+>
+> Copie les deux scripts du rouleau à pâtisserie sur le four en faisant glisser chaque script sur le four dans la liste des sprites. Ajoute également les sons `Alert`{:class="block3sound"} et `Tada`{:class="block3sound"}.
+
+> [!TASK]
+>
+> Mets à jour les scripts copiés pour le four. It costs 3000 and adds `18`{:class="block3variables"} to `pizzas per click`{:class="block3variables"}.
+>
+> <p align="center"><img src="images/oven.png" alt="Oven sprite icon." width="96" height="96" style="object-fit: contain;"></p>
+>
+> ```blocks3
+> when I receive [start v]
+> set drag mode [not draggable v]
+> switch costume to (oven v)
+> hide
+> wait until <(pizzas) > (2999)>
+> show
+> start sound (Alert v)
+> say [New equipment unlocked!] for (2) seconds
+> ```
+>
+> ```blocks3
+> when this sprite clicked
+> if <<(costume [number v]) = (1)> and <(pizzas) > (2999)>> then
+> start sound (Tada v)
+> change [pizzas v] by (-3000)
+> change [pizzas per click v] by (18)
+> next costume
+> end
+> ```
+
+Clique jusqu'à ce que le score atteigne 3000. Buy the oven and check that its green-tick costume appears. With all three pieces of equipment, each click is worth 24.
+
+> [!TASK]
+>
+> Pour gagner, il faut que le joueur obtienne toutes les améliorations. On your main clicker sprite, update the `wait until`{:class="block3control"} so the player needs a high score **and** all the equipment (in the demo project, all three together make `pizzas per click`{:class="block3variables"} equal `24`{:class="block3variables"}).
+>
+> <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
+>
+> ```blocks3
+> when I receive [start v]
+> +wait until <<(pizzas) > (10000)> and <(pizzas per click) = (24)>>
+> start sound (Win v)
+> say [You Win!] for (2) seconds
+> stop [all v]
+> ```
+
+Achète les trois équipements. Le message de victoire n'apparaît désormais que lorsque le projet de démonstration est entièrement équipé.

@@ -1,4 +1,4 @@
-## Aggiungi un secondo aiutante
+## Add a second auto-clicker
 
 Aggiungi un secondo aiutante più potente che prepara cinque pizze al secondo invece di una.
 
@@ -12,7 +12,7 @@ Aggiungi un secondo aiutante più potente che prepara cinque pizze al secondo in
 
 > [!TASK]
 >
-> Utilizza la casella **Dimensione** sotto lo Stage per ridimensionare il secondo assistente, quindi trascinalo in una posizione libera. La nonna del progetto dimostrativo ha una dimensione del 30% e si trova sotto lo chef sulla destra.
+> Utilizza la casella **Dimensione** sotto lo Stage per ridimensionare il secondo assistente, quindi trascinalo in una posizione libera. The demo project's granny is 30% size and sits below the chef on the right.
 
 > [!TASK]
 >
@@ -36,26 +36,29 @@ Aggiungi un secondo aiutante più potente che prepara cinque pizze al secondo in
 
 > [!TASK]
 >
-> Fai clic su `Stage`{:class="block3looks"} e aggiungi i valori iniziali per le nuove variabili. Il secondo aiutante inizia con `100` pizze perché lavora cinque volte più velocemente.
+> Click the **Stage** and add starting values for the new variables. The second helper starts at 100 pizzas because it works five times faster.
 >
 > ![Selezione dello Stage, a destra dell'elenco degli sprite.](images/select-stage.png)
 >
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
 > ```blocks3
 > when green flag clicked
-> set [pizze v] to (0)
-> set [pizze per clic v] to (1)
-> set [chef v] to (0)
-> set [prezzo chef v] to (50)
-> +set [nonne v] to (0)
-> +set [prezzo della nonna v] to (100)
-> aggiorna pizze al secondo :: custom
+> set [pizzas v] to (0)
+> set [pizzas per click v] to (1)
+> set [chefs v] to (0)
+> set [chef price v] to (50)
+> +set [grannies v] to (0)
+> +set [granny price v] to (100)
+> update pizzas per second :: custom
+> broadcast (start v)
 > forever
 > wait (1) seconds
-> change [pizze v] by (pizze al secondo)
+> change [pizzas v] by (pizzas per second)
 > end
 > ```
 
-Clicca sulla bandierina verde. Le nuove variabili dovrebbero mostrare `nonne 0` e `prezzo della nonna 100`.
+Clicca sulla bandierina verde. The new readouts should show `grannies`{:class="block3variables"} as 0 and `granny price`{:class="block3variables"} as 100.
 
 > [!TASK]
 >
@@ -68,10 +71,10 @@ Clicca sulla bandierina verde. Le nuove variabili dovrebbero mostrare `nonne 0` 
 > ```blocks3
 > when this sprite clicked
 > start sound (Collect v)
-> change [pizze v] by ((0) - (prezzo della nonna))
-> change [nonne v] by (1)
-> set [prezzo della nonna v] to (round ((prezzo della nonna) * (1.15)))
-> broadcast (aggiorna v)
+> change [pizzas v] by ((0) - (granny price))
+> change [grannies v] by (1)
+> set [granny price v] to (round ((granny price) * (1.15)))
+> broadcast (update v)
 > ```
 
 > [!TASK]
@@ -82,10 +85,10 @@ Clicca sulla bandierina verde. Le nuove variabili dovrebbero mostrare `nonne 0` 
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [non trascinabile v]
+> set drag mode [not draggable v]
 > hide
 > forever
-> if <(pizze) > ((prezzo della nonna) - (1))> then
+> if <(pizzas) > ((granny price) - (1))> then
 > show
 > else
 > hide
@@ -97,22 +100,24 @@ Clicca sulla bandierina verde e fai salire il punteggio. Il primo aiutante dovre
 
 > [!TASK]
 >
-> Su `Stage`{:class="block3looks"}, aggiorna la definizione di `aggiorna pizze al secondo`{:class="block3custom"}.
+> Update the `update pizzas per second`{:class="block3custom"} definition.
 >
-> Il numero degli chef rappresenta già il loro contributo, poiché ognuno prepara una pizza al secondo. Ogni nonnina ne fa cinque, quindi moltiplica solo `nonne`{:class="block3variables"} per `5`.
+> Il numero degli chef rappresenta già il loro contributo, poiché ognuno prepara una pizza al secondo. Each granny makes five, so multiply only `grannies`{:class="block3variables"} by `5`{:class="block3operators"}.
 >
 > ![Selezione dello Stage, a destra dell'elenco degli sprite.](images/select-stage.png)
 >
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
 > ```blocks3
-> define aggiorna pizze al secondo
-> set [pizze al secondo v] to ((chef) + ((nonne) * (5)))
+> define update pizzas per second
+> set [pizzas per second v] to ((chefs) + ((grannies) * (5)))
 > ```
 
 > [!TIP]
 >
 > La scelta dei costi e delle ricompense in modo che ogni potenziamento risulti vantaggioso si chiama **bilanciamento del gioco**.
 
-Assumi un primo aiutante e una nonna. `pizze al secondo` dovrebbe diventare `6`: una dal primo aiutante e cinque dalla nonna. Smetti di cliccare e controlla che il punteggio aumenti di sei ogni secondo.
+Assumi un primo aiutante e una nonna. `pizzas per second`{:class="block3variables"} should become 6: one from the first helper and five from the granny. Smetti di cliccare e controlla che il punteggio aumenti di sei ogni secondo.
 
 Ora disponi di un clicker infinito e completo: clic, equipaggiamento e aiutanti a ripetizione, tutti funzionanti insieme.
 

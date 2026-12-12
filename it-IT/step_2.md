@@ -26,7 +26,7 @@ Aggiungi un elemento su cui cliccare e un punteggio che aumenta a ogni clic.
 
 > [!TASK]
 >
-> Crea una variabile di punteggio e assegnale un nome plurale appropriato, come ad esempio `pizze`, `monete`, `gol` o `stelle`. Seleziona questa casella affinché il giocatore possa visualizzare il proprio punteggio.
+> Make a score variable and give it a sensible plural name, such as `pizzas`{:class="block3variables"}, `coins`{:class="block3variables"}, `goals`{:class="block3variables"}, or `stars`{:class="block3variables"}. Seleziona questa casella affinché il giocatore possa visualizzare il proprio punteggio.
 >
 > I blocchi dimostrativi utilizzano `pizze`{:class="block3variables"}. Se scegli un altro nome, usa la tua variabile ovunque vedi `pizze`{:class="block3variables"}.
 >
@@ -42,7 +42,7 @@ Aggiungi un elemento su cui cliccare e un punteggio che aumenta a ogni clic.
 >
 > ```blocks3
 > when this sprite clicked
-> change [pizze v] by (1)
+> change [pizzas v] by (1)
 > ```
 
 Fai clic sul tuo sprite. La tua variabile punteggio aumenta.
@@ -58,7 +58,7 @@ Fai clic sul tuo sprite. La tua variabile punteggio aumenta.
 > ```blocks3
 > when this sprite clicked
 > +start sound (Tennis Hit v)
-> change [pizze v] by (1)
+> change [pizzas v] by (1)
 > ```
 
 > [!TIP]
@@ -74,7 +74,7 @@ Fai clic sul tuo sprite. La tua variabile punteggio aumenta.
 > ```blocks3
 > when this sprite clicked
 > start sound (Tennis Hit v)
-> change [pizze v] by (1)
+> change [pizzas v] by (1)
 > +change size by (10)
 > +wait (0.05) seconds
 > +change size by (-10)
@@ -86,47 +86,51 @@ Fai clic sul tuo sprite. La tua variabile punteggio aumenta.
 
 > [!TASK]
 >
-> Inizia un nuovo script. Sulla bandierina verde, utilizza `rendi lo sprite non trascinabile`{:class="block3sensing"} in modo che il giocatore lo possa cliccare senza trascinarlo accidentalmente per lo Stage.
+> Inizia un nuovo script. Sulla bandierina verde, utilizza `rendi lo sprite non trascinabile`{:class="block3sensing"} in modo che il giocatore lo possa cliccare senza trascinarlo accidentalmente in giro per lo Stage.
 >
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [non trascinabile v]
+> set drag mode [not draggable v]
+> ```
+
+> [!TASK]
+>
+> Click the **Stage** and reset the score on the green flag. Then `broadcast (start)`{:class="block3events"}, so other scripts know the score has been reset. In the `broadcast`{:class="block3events"} block, open the message menu, choose **New message**, and name it `start`{:class="block3events"}.
+>
+> ![Selezione dello Stage, a destra dell'elenco degli sprite.](images/select-stage.png)
+>
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
+> ```blocks3
+> when green flag clicked
+> set [pizzas v] to (0)
+> broadcast (start v)
 > ```
 
 > [!TASK]
 >
 > Aggiungi il suono `Win`{:class="block3sound"} al tuo sprite clicker.
 
-> [!TASK]
+> [!COMPITO]
 >
-> Aggiungi la **condizione di vittoria** allo stesso script. Aspetta che il punteggio sia abbastanza alto, poi festeggia.
+> Add the **win condition** as a new script that runs when the sprite receives `start`{:class="block3events"}. Aspetta che il punteggio sia abbastanza alto, poi festeggia.
+>
+> <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [non trascinabile v]
-> +wait until <(pizze) > (10000)>
-> +start sound (Win v)
-> +say [Hai vinto!] for (2) seconds
-> +stop [tutto v]
+> when I receive [start v]
+> wait until <(pizzas) > (10000)>
+> start sound (Win v)
+> say [You Win!] for (2) seconds
+> stop [all v]
 > ```
 
 > [!TIP]
 >
 > Una **condizione di vittoria** è la regola che stabilisce quando un giocatore ha completato o vinto una partita.
 
-> [!TASK]
->
-> Clicca su `Stage`{:class="block3looks"} e resetta il punteggio sulla bandiera verde.
->
-> ![Selezione dello Stage, a destra dell'elenco degli sprite.](images/select-stage.png)
->
-> ```blocks3
-> when green flag clicked
-> set [pizze v] to (0)
-> ```
-
-> [!TASK]
+> [!COMPITO]
 >
 > **Prova:** Clicca sulla bandierina verde. Il tuo punteggio dovrebbe partire da 0 e aumentare a ogni clic.
