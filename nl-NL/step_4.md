@@ -110,7 +110,7 @@ Klik door tot de score 3000 is. Koop de oven en controleer of het groene vinkje-
 
 > [!TASK]
 >
-> Om te winnen, moet een speler alle upgrades zien te bemachtigen. Werk de `wacht tot`{:class="block3control"} bij van je belangrijkste klikker sprite, zodat de speler een hoge score **en** alle apparatuur nodig heeft (in het demo-project, alle drie samen maken `pizzas per klik`{:class="block3variables"} gelijk aan `24`{:class="block3variables"}).
+> Om te winnen, moet een speler alle upgrades zien te bemachtigen. Werk de `wacht tot`{:class="block3control"} bij van je belangrijkste klikker sprite, zodat de speler een hoge score **en** alle apparatuur nodig heeft (in het demo-project, alle drie samen maken `pizza's per klik`{:class="block3variables"} gelijk aan `24`{:class="block3variables"}).
 >
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >

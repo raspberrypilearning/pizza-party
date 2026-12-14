@@ -125,7 +125,7 @@ Klik op de groene vlag en vervolgens op de hoofdsprite. De helper moet tot 49 pi
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> define update pizzas per second
+> define bijwerken pizza's per seconde
 > set [pizza's per seconde v] to (chef-koks)
 > ```
 
