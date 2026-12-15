@@ -38,8 +38,6 @@ Add a helper that makes pizzas every second, even when the player stops clicking
 >
 > The first helper costs 50, so the cutter still unlocks first at 25.
 >
-> ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
->
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
@@ -117,8 +115,6 @@ Click the green flag and click the main sprite. The helper should stay hidden up
 > Click the **Stage**. In `My Blocks`{:class="block3custom"}, click **Make a Block**, name it `update pizzas per second`{:class="block3custom"}, and build its definition.
 >
 > Each chef makes one pizza per second, so the rate is the same as the number stored in `chefs`{:class="block3variables"}.
->
-> ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
 >
 > ![The Make a Block button in the My Blocks palette.](images/make-a-block.png)
 >

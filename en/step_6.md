@@ -38,8 +38,6 @@ Add a second, more powerful helper that makes five pizzas per second instead of 
 >
 > Click the **Stage** and add starting values for the new variables. The second helper starts at 100 pizzas because it works five times faster.
 >
-> ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
->
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
@@ -103,8 +101,6 @@ Click the green flag and build the score. The first helper should appear at 50 p
 > Update the `update pizzas per second`{:class="block3custom"} definition.
 >
 > The number of chefs is already their contribution because each makes one pizza per second. Each granny makes five, so multiply only `grannies`{:class="block3variables"} by `5`{:class="block3operators"}.
->
-> ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
 >
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >

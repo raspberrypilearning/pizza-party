@@ -36,9 +36,9 @@ Voeg een tweede, krachtigere helper toe die vijf pizza's per seconde maakt in pl
 
 > [!TASK]
 >
-> Klik op het `Speelveld`{:class="block3looks"} en voeg beginwaarden voor de nieuwe variabelen toe. De tweede helper begint op `100` pizza's omdat zij vijf keer sneller werkt.
+> Klik op het **Speelveld** en voeg beginwaarden voor de nieuwe variabelen toe. De tweede helper begint op 100 pizza's omdat zij vijf keer sneller werkt.
 >
-> ![Het Speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when green flag clicked
@@ -49,13 +49,14 @@ Voeg een tweede, krachtigere helper toe die vijf pizza's per seconde maakt in pl
 > +set [oma's v] to (0)
 > +set [oma prijs v] to (100)
 > bijwerken pizza's per seconde :: custom
+> broadcast (start v)
 > forever
 > wait (1) seconds
 > change [pizza's v] by (pizza's per seconde)
 > end
 > ```
 
-Klik op de groene vlag. De nieuwe uitlezingen zouden `oma's 0` en `oma prijs 100` moeten weergeven.
+Klik op de groene vlag. De nieuwe uitlezingen moeten `oma's`{:class="block3variables"} als 0 en `oma prijs`{:class="block3variables"} als 100 tonen.
 
 > [!TASK]
 >
@@ -70,7 +71,7 @@ Klik op de groene vlag. De nieuwe uitlezingen zouden `oma's 0` en `oma prijs 100
 > start sound (Collect v)
 > change [pizza's v] by ((0) - (oma prijs))
 > change [oma's v] by (1)
-> set [goma prijs v] to (round ((oma prijs) * (1.15)))
+> set [oma prijs v] to (round ((oma prijs) * (1.15)))
 > broadcast (bijwerken v)
 > ```
 
@@ -97,11 +98,11 @@ Klik op de groene vlag en bouw je score op. De eerste helper moet verschijnen bi
 
 > [!TASK]
 >
-> Werk op het `Speelveld`{:class="block3looks"} de definitie van `bijwerken pizza's per seconde`{:class="block3custom"} bij.
+> Werk de `wijzig pizza's per seconde`{:class="block3custom"} definitie bij.
 >
-> Het aantal chef-koks is ook hun bijdrage, want ieder maakt één pizza per seconde. Elke oma maakt er vijf tegelijk, dus vermenigvuldig alleen `oma's`{:class="block3variables"} met `5`.
+> Het aantal chef-koks is ook hun bijdrage, want ieder maakt één pizza per seconde. Elke oma maakt er vijf tegelijk, dus vermenigvuldig alleen `oma's`{:class="block3variables"} met `5`{:class="block3operators"}.
 >
-> ![Het Speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > define bijwerken pizza's per seconde
@@ -112,7 +113,7 @@ Klik op de groene vlag en bouw je score op. De eerste helper moet verschijnen bi
 >
 > Het afwegen van kosten en beloningen zodat elke upgrade de moeite waard aanvoelt, wordt **spelbalancering** genoemd.
 
-Koop een eerste helper en een oma. Het aantal pizza's per seconde moet 6 worden: één van de eerste helper en vijf van de oma. Stop met klikken en controleer of de score elke seconde met zes stijgt.
+Koop een eerste helper en een oma. `pizza's per seconde`{:class="block3variables"} moet 6 worden: één van de eerste helper en vijf van oma. Stop met klikken en controleer of de score elke seconde met zes stijgt.
 
 Je hebt nu een complete, eindeloze clicker: klikken, apparatuur en herhaalbare helpers die allemaal samenwerken.
 

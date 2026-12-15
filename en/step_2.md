@@ -99,8 +99,6 @@ Click your sprite. Your score variable goes up.
 >
 > Click the **Stage** and reset the score on the green flag. Then `broadcast (start)`{:class="block3events"}, so other scripts know the score has been reset. In the `broadcast`{:class="block3events"} block, open the message menu, choose **New message**, and name it `start`{:class="block3events"}.
 >
-> ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
->
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3

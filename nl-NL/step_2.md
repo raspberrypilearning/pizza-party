@@ -26,7 +26,7 @@ Voeg iets toe om op te klikken en een score die omhoog gaat wanneer je erop klik
 
 > [!TASK]
 >
-> Maak een scorevariabele aan en geef deze een logische meervoudsnaam, zoals 'pizza's', 'munten', 'doelpunten' of 'sterren'. Vink deze aan zodat de speler zijn score kan zien.
+> Maak een score variabele en geef deze een logische meervoudsnaam, zoals `pizza's`{:class="block3variables"}, `munten`{:class="block3variables"}, `doelpunten`{:class="block3variables"}, of `sterren`{:class="block3variables"}. Vink deze aan zodat de speler zijn score kan zien.
 >
 > De demoblokken gebruiken `pizza's`{:class="block3variables"}. Als je een andere naam kiest, gebruik dan jouw variabele overal waar je `pizza's`{:class="block3variables"} ziet.
 >
@@ -97,35 +97,37 @@ Klik op je sprite. Je scorevariabele gaat omhoog.
 
 > [!TASK]
 >
+> Klik op het **Speelveld** en reset de score bij de groene vlag. Vervolgens `zend signaal (start)`{:class="block3events"}, zodat andere scripts weten dat de score is gereset. In het `zend signaal`{:class="block3events"} blok, open het berichtmenu, kies **Nieuw bericht**, en noem het `start`{:class="block3events"}.
+>
+> <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
+>
+> ```blocks3
+> when green flag clicked
+> set [pizza's v] to (0)
+> broadcast (start v)
+> ```
+
+> [!TASK]
+>
 > Voeg het `Win`{:class="block3sound"} geluid toe aan je clicker-sprite.
 
 > [!TASK]
 >
-> Voeg de **winstvoorwaarde** toe aan hetzelfde script. Deze wacht tot de score hoog genoeg is en viert dan de winst.
+> Voeg de **winvoorwaarde** toe als een nieuw script dat wordt uitgevoerd wanneer de sprite het signaal `start`{:class="block3events"} ontvangt. Deze wacht tot de score hoog genoeg is en viert dan de winst.
+>
+> <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [niet sleepbaar v]
-> +wait until <(pizza's) > (10000)>
-> +start sound (Win v)
-> +say [Je hebt gewonnen!] for (2) seconds
-> +stop [alle v]
+> when I receive [start v]
+> wait until <(pizza's) > (10000)>
+> start sound (Win v)
+> say [Je hebt gewonnen!] for (2) seconds
+> stop [alle v]
 > ```
 
 > [!TIP]
 >
 > Een **winstvoorwaarde** is de regel die bepaalt wanneer een speler een spel heeft voltooid of gewonnen.
-
-> [!TASK]
->
-> Klik op het `Speelveld`{:class="block3looks"} en zet de score op 0 wanneer op de groene vlag wordt geklikt.
->
-> ![Het speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
->
-> ```blocks3
-> when green flag clicked
-> set [pizza's v] to (0)
-> ```
 
 > [!TASK]
 >
