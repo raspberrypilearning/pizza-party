@@ -16,8 +16,6 @@ Voeg apparatuur toe die de speler kan vrijspelen, zodat elke klik meer waarde he
 >
 > Klik op het **Speelveld** en zet `pizza's per klik`{:class="block3variables"} op `1`{:class="block3variables"} bij de groene vlag, zodat een klik er ten minste één toevoegt.
 >
-> ![Het speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
->
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3

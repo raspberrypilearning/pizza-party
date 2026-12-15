@@ -38,8 +38,6 @@ Voeg een helper toe die elke seconde pizza's maakt, zelfs als de speler stopt me
 >
 > De eerste helper kost 50, dus de snijder wordt nog steeds als eerste ontgrendeld bij 25.
 >
-> ![Het Speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
->
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
@@ -117,8 +115,6 @@ Klik op de groene vlag en vervolgens op de hoofdsprite. De helper moet tot 49 pi
 > Klik op het **Speelveld**. In `Mijn blokken`{:class="block3custom"}, klik je op **Maak een blok**, noem het `bijwerken pizza's per seconde`{:class="block3custom"}, en bouw de definitie.
 >
 > Elke chef-kok maakt één pizza per seconde, dus de snelheid is gelijk aan het getal dat is opgeslagen in `chef-koks`{:class="block3variables"}.
->
-> ![Het Speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
 >
 > ![De knop 'Maak een blok' in het Mijn Blokken menu.](images/make-a-block.png)
 >

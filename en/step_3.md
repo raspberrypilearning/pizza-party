@@ -16,8 +16,6 @@ Add equipment the player can unlock to make every click worth more.
 >
 > Click the **Stage** and set `pizzas per click`{:class="block3variables"} to `1`{:class="block3variables"} on the green flag, so a click always adds at least one.
 >
-> ![Selecting the Stage, to the right of the sprite list.](images/select-stage.png)
->
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3

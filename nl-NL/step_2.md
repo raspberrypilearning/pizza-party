@@ -99,8 +99,6 @@ Klik op je sprite. Je scorevariabele gaat omhoog.
 >
 > Klik op het **Speelveld** en reset de score bij de groene vlag. Vervolgens `zend signaal (start)`{:class="block3events"}, zodat andere scripts weten dat de score is gereset. In het `zend signaal`{:class="block3events"} blok, open het berichtmenu, kies **Nieuw bericht**, en noem het `start`{:class="block3events"}.
 >
-> ![Het speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
->
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3

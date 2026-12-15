@@ -38,8 +38,6 @@ Voeg een tweede, krachtigere helper toe die vijf pizza's per seconde maakt in pl
 >
 > Klik op het **Speelveld** en voeg beginwaarden voor de nieuwe variabelen toe. De tweede helper begint op 100 pizza's omdat zij vijf keer sneller werkt.
 >
-> ![Het Speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
->
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
@@ -103,8 +101,6 @@ Klik op de groene vlag en bouw je score op. De eerste helper moet verschijnen bi
 > Werk de `wijzig pizza's per seconde`{:class="block3custom"} definitie bij.
 >
 > Het aantal chef-koks is ook hun bijdrage, want ieder maakt één pizza per seconde. Elke oma maakt er vijf tegelijk, dus vermenigvuldig alleen `oma's`{:class="block3variables"} met `5`{:class="block3operators"}.
->
-> ![Het Speelveld selecteren, rechts van de sprite lijst.](images/select-stage.png)
 >
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
