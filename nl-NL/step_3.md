@@ -66,7 +66,7 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 >
 > Verander het tweede uiterlijk zodat duidelijk te zien is dat het apparaat is aangeschaft. Het demo-project voegt een groene vinkje toe.
 >
-> ![Het snijder uiterlijk met een groen vinkje toegevoegd.](images/cutter2.png)
+> <p align="center"><img src="images/cutter2.png" alt="Het snijder uiterlijk met een groen vinkje toegevoegd." width="180"></p>
 
 > [!TASK]
 >
