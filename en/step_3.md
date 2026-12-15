@@ -66,7 +66,7 @@ Nothing changes yet, because `pizzas per click`{:class="block3variables"} is sti
 >
 > Change the second costume so it clearly shows the equipment has been bought. The demo project adds a green tick.
 >
-> ![The cutter costume with a green tick added.](images/cutter2.png)
+> <p align="center"><img src="images/cutter2.png" alt="The cutter costume with a green tick added." width="180"></p>
 
 > [!TASK]
 >
