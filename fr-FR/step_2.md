@@ -92,7 +92,7 @@ Clique sur ton sprite. La variable de ton score augmente.
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [not draggable v]
+> set drag mode [non glissable v]
 > ```
 
 > [!TASK]
@@ -104,7 +104,7 @@ Clique sur ton sprite. La variable de ton score augmente.
 > ```blocks3
 > when green flag clicked
 > set [pizzas v] to (0)
-> broadcast (start v)
+> broadcast (démarrage v)
 > ```
 
 > [!TASK]
@@ -118,11 +118,11 @@ Clique sur ton sprite. La variable de ton score augmente.
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when I receive [start v]
+> when I receive [démarrage v]
 > wait until <(pizzas) > (10000)>
 > start sound (Win v)
-> say [You Win!] for (2) seconds
-> stop [all v]
+> say [Tu as gagné !] for (2) seconds
+> stop [tout v]
 > ```
 
 > [!TIP]

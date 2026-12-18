@@ -35,22 +35,22 @@ Développe le prototype du coupeur avec deux améliorations supplémentaires qui
 > <p align="center"><img src="images/rolling_pin.png" alt="Rolling pin sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when I receive [start v]
-> set drag mode [not draggable v]
-> switch costume to (rolling_pin v)
+> when I receive [démarrage v]
+> set drag mode [non glissable v]
+> switch costume to (rouleau_a_patisserie v)
 > hide
 > wait until <(pizzas) > (499)>
 > show
 > start sound (Alert v)
-> say [New equipment unlocked!] for (2) seconds
+> say [Nouvel équipement débloqué !] for (2) seconds
 > ```
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [number v]) = (1)> and <(pizzas) > (499)>> then
+> if <<(costume [numéro v]) = (1)> and <(pizzas) > (499)>> then
 > start sound (Tada v)
 > change [pizzas v] by (-500)
-> change [pizzas per click v] by (4)
+> change [pizzas par clic v] by (4)
 > next costume
 > end
 > ```
@@ -86,22 +86,22 @@ Clique jusqu'à ce que le score atteigne 500. Le rouleau à pâtisserie apparaî
 > <p align="center"><img src="images/oven.png" alt="Oven sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when I receive [start v]
-> set drag mode [not draggable v]
-> switch costume to (oven v)
+> when I receive [démarrage v]
+> set drag mode [non glissable v]
+> switch costume to (four v)
 > hide
 > wait until <(pizzas) > (2999)>
 > show
 > start sound (Alert v)
-> say [New equipment unlocked!] for (2) seconds
+> say [Nouvel équipement débloqué !] for (2) seconds
 > ```
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [number v]) = (1)> and <(pizzas) > (2999)>> then
+> if <<(costume [numéro v]) = (1)> and <(pizzas) > (2999)>> then
 > start sound (Tada v)
 > change [pizzas v] by (-3000)
-> change [pizzas per click v] by (18)
+> change [pizzas par clic v] by (18)
 > next costume
 > end
 > ```
@@ -115,11 +115,11 @@ Clique jusqu'à ce que le score atteigne 3000. Achète le four et vérifie que s
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when I receive [start v]
-> +wait until <<(pizzas) > (10000)> and <(pizzas per click) = (24)>>
+> when I receive [démarrage v]
+> +wait until <<(pizzas) > (10000)> and <(pizzas par clic) = (24)>>
 > start sound (Win v)
-> say [You Win!] for (2) seconds
-> stop [all v]
+> say [Tu as gagné !] for (2) seconds
+> stop [tout v]
 > ```
 
 Achète les trois équipements. Le message de victoire n'apparaît désormais que lorsque le projet de démonstration est entièrement équipé.

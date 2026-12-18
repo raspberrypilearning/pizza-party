@@ -43,11 +43,11 @@ Ajoute un assistant qui fait des pizzas chaque seconde, même lorsque le joueur 
 > ```blocks3
 > when green flag clicked
 > set [pizzas v] to (0)
-> set [pizzas per click v] to (1)
+> set [pizzas par clic v] to (1)
 > +set [chefs v] to (0)
-> +set [chef price v] to (50)
-> +set [pizzas per second v] to (0)
-> broadcast (start v)
+> +set [prix chef v] to (50)
+> +set [pizzas par seconde v] to (0)
+> broadcast (démarrage v)
 > ```
 
 Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `chefs`{:class="block3variables"} à 0, `prix chef`{:class="block3variables"} à 50, et `pizzas par seconde`{:class="block3variables"} à 0.
@@ -63,7 +63,7 @@ Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `chefs`{:cl
 > ```blocks3
 > when this sprite clicked
 > start sound (Clang v)
-> change [pizzas v] by ((0) - (chef price))
+> change [pizzas v] by ((0) - (prix cheg))
 > change [chefs v] by (1)
 > ```
 
@@ -74,11 +74,11 @@ Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `chefs`{:cl
 > Multiplier par `1.15`{:class="block3operators"} ajoute 15% à l'ancien prix. `arrondi`{:class="block3operators"} conserve le nouveau prix sous forme de nombre entier.
 >
 > ```blocks3
-> quand ce sprite est cliqué
-> jouer le son (Clang v)
-> ajouter((0) - (prix chef)) à [pizzas v] 
-> ajouter 1 à [chefs v] 
-> +mettre [prix chef v] à (arrondir ((prix chef) * (1,15)))
+> when this sprite clicked
+> start sound (Clang v)
+> change [pizzas v] by ((0) - (prix chef))
+> change [chefs v] by (1)
+> +set [prix chef v] to (round ((prix chef) * (1.15)))
 > ```
 
 Le premier assistant coûte 50 pizzas. Après l'achat, `chefs`{:class="block3variables"} devrait être égal à 1 et `prix chef`{:class="block3variables"} devrait être égal à 57.
@@ -97,10 +97,10 @@ Le premier assistant coûte 50 pizzas. Après l'achat, `chefs`{:class="block3var
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [not draggable v]
+> set drag mode [non glissable v]
 > hide
 > forever
-> if <(pizzas) > ((chef price) - (1))> then
+> if <(pizzas) > ((prix chef) - (1))> then
 > show
 > else
 > hide
@@ -121,8 +121,8 @@ Clique sur le drapeau vert et clique sur le sprite principal. L'assistant devrai
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> define update pizzas per second
-> set [pizzas per second v] to (chefs)
+> define mettre à jour les pizzas par seconde
+> set [pizzas par seconde v] to (chefs)
 > ```
 
 > [!TIP]
@@ -138,23 +138,23 @@ Clique sur le drapeau vert et clique sur le sprite principal. L'assistant devrai
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when I receive (update v)
-> update pizzas per second :: custom
+> when I receive (mettre à jour v)
+> mettre à jour pizzas par seconde :: custom
 > ```
 
 > [!TASK]
 >
-> Envoie `mise à jour`{:class="block3events"} à la fin du script d'achat de l'assistant afin que la Scène recalcule le prix après chaque achat.
+> Envoie `mettre à jour`{:class="block3events"} à la fin du script d'achat de l'assistant afin que la Scène recalcule le prix après chaque achat.
 >
 > <p align="center"><img src="images/chef.png" alt="Chef sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when this sprite clicked
 > start sound (Clang v)
-> change [pizzas v] by ((0) - (chef price))
+> change [pizzas v] by ((0) - (prix chef))
 > change [chefs v] by (1)
-> set [chef price v] to (round ((chef price) * (1.15)))
-> +broadcast (update v)
+> set [prix chef v] to (round ((prix chef) * (1.15)))
+> +broadcast (mettre à jour v)
 > ```
 
 > [!TASK]
@@ -166,14 +166,14 @@ Clique sur le drapeau vert et clique sur le sprite principal. L'assistant devrai
 > ```blocks3
 > when green flag clicked
 > set [pizzas v] to (0)
-> set [pizzas per click v] to (1)
+> set [pizzas par clic v] to (1)
 > set [chefs v] to (0)
-> set [chef price v] to (50)
-> +update pizzas per second :: custom
-> broadcast (start v)
+> set [prix chef v] to (50)
+> +mettre à jour les pizzas par seconde :: custom
+> broadcast (démarrage v)
 > +forever
 > wait (1) seconds
-> change [pizzas v] by (pizzas per second)
+> change [pizzas v] by (pizzas par seconde)
 > end
 > ```
 

@@ -21,8 +21,8 @@ Ajoute des équipements que le joueur peut débloquer pour que chaque clic ait p
 > ```blocks3
 > when green flag clicked
 > set [pizzas v] to (0)
-> +set [pizzas per click v] to (1)
-> broadcast (start v)
+> +set [pizzas par clic v] to (1)
+> broadcast (démarrage v)
 > ```
 
 > [!TASK]
@@ -34,7 +34,7 @@ Ajoute des équipements que le joueur peut débloquer pour que chaque clic ait p
 > ```blocks3
 > when this sprite clicked
 > start sound (Tennis Hit v)
-> +change [pizzas v] by (pizzas per click)
+> +change [pizzas v] by (pizzas par clic)
 > change size by (10)
 > wait (0.05) seconds
 > change size by (-10)
@@ -79,9 +79,9 @@ Rien ne change encore, parce que `pizzas par clic`{:class="block3variables"} est
 > <p align="center"><img src="images/cutter.png" alt="Cutter sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when I receive [start v]
-> set drag mode [not draggable v]
-> switch costume to (cutter v)
+> when I receive [démarrage v]
+> set drag mode [non glissable v]
+> switch costume to (coupeur v)
 > hide
 > ```
 
@@ -92,14 +92,14 @@ Rien ne change encore, parce que `pizzas par clic`{:class="block3variables"} est
 > Le coupeur coûte 25 de la variable de score, donc il apparaît quand le joueur ou la joueuse a plus de `24`{:class="block3operators"}. Utilise des chiffres plus élevés pour rendre les équipements ultérieurs plus chers.
 >
 > ```blocks3
-> when I receive [start v]
-> set drag mode [not draggable v]
-> switch costume to (cutter v)
+> when I receive [démarrage v]
+> set drag mode [non glissable v]
+> switch costume to (coupeur v)
 > hide
 > +wait until <(pizzas) > (24)>
 > +show
 > +start sound (Alert v)
-> +say [New equipment unlocked!] for (2) seconds
+> +say [Nouvel équipement débloqué !] for (2) seconds
 > ```
 
 > [!TIP]
@@ -118,10 +118,10 @@ Rien ne change encore, parce que `pizzas par clic`{:class="block3variables"} est
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [number v]) = (1)> and <(pizzas) > (24)>> then
+> if <<(costume [numéro v]) = (1)> and <(pizzas) > (24)>> then
 > start sound (Tada v)
 > change [pizzas v] by (-25)
-> change [pizzas per click v] by (1)
+> change [pizzas par clic v] by (1)
 > next costume
 > end
 > ```
