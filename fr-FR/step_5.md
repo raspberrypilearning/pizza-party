@@ -133,7 +133,7 @@ Clique sur le drapeau vert et clique sur le sprite principal. L'assistant devrai
 >
 > Ajoute un script qui exécute le nouveau bloc chaque fois qu'un assistant demande la mise à jour du prix.
 >
-> Dans le bloc `quand je reçois`{:class="block3events"}, ouvre le menu messages, choisis **Nouveau message**, et nomme-le `mise à jour`{:class="block3events"}.
+> Dans le bloc `quand je reçois`{:class="block3events"}, ouvre le menu messages, choisis **Nouveau message**, et nomme-le `mettre à jour`{:class="block3events"}.
 >
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
@@ -159,7 +159,7 @@ Clique sur le drapeau vert et clique sur le sprite principal. L'assistant devrai
 
 > [!TASK]
 >
-> Termine le script de drapeau vert avec l'horloge du jeu. Remplace `mettre pizzas par seconde à 0`{:class="block3variables"} par ton bloc `mise à jour pizzas par seconde`{:class="block3custom"}. Ensuite, après `envoyer à tous (démarrage)`{:class="block3events"}, ajoute une boucle `répéter indéfiniment`{:class="block3control"} qui ajoute le prix actuel de `pizzas par seconde`{:class="block3variables"} au score chaque seconde.
+> Termine le script de drapeau vert avec l'horloge du jeu. Remplace `mettre pizzas par seconde à 0`{:class="block3variables"} par ton bloc `mettre à jour pizzas par seconde`{:class="block3custom"}. Ensuite, après `envoyer à tous (démarrage)`{:class="block3events"}, ajoute une boucle `répéter indéfiniment`{:class="block3control"} qui ajoute le prix actuel de `pizzas par seconde`{:class="block3variables"} au score chaque seconde.
 >
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
