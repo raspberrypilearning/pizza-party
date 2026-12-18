@@ -63,7 +63,7 @@ Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `chefs`{:cl
 > ```blocks3
 > when this sprite clicked
 > start sound (Clang v)
-> change [pizzas v] by ((0) - (prix cheg))
+> change [pizzas v] by ((0) - (prix chef))
 > change [chefs v] by (1)
 > ```
 
