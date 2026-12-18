@@ -34,7 +34,7 @@ Ajoute un assistant qui fait des pizzas chaque seconde, même lorsque le joueur 
 
 > [!TASK]
 >
-> Clique sur la **Scène**{: class="block3looks"} et donne des valeurs de départ aux variables d'assistant sur le drapeau vert.
+> Clique sur la **Scène**{:class="block3looks"} et donne des valeurs de départ aux variables d'assistant sur le drapeau vert.
 >
 > Le premier assistant coûte 50, donc le coupeur se débloque toujours en premier à 25.
 >
@@ -50,7 +50,7 @@ Ajoute un assistant qui fait des pizzas chaque seconde, même lorsque le joueur 
 > broadcast (start v)
 > ```
 
-Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `chefs`{:class="block3variables"} à 0, `prix chef `{:class="block3variables"} à 50, et `pizzas par seconde`{:class="block3variables"} à 0.
+Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `chefs`{:class="block3variables"} à 0, `prix chef`{:class="block3variables"} à 50, et `pizzas par seconde`{:class="block3variables"} à 0.
 
 > [!TASK]
 >
