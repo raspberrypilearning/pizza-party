@@ -1,0 +1,4 @@
+name: "Démarrage Pizza Party"
+identifier: "pizza-party-starter"
+type: 'code_editor_scratch'
+build: true
