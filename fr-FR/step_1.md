@@ -5,7 +5,7 @@ Crée un jeu de clic sans fin où les joueurs cliquent un élément, achètent d
 > [!NOPRINT]
 >
 > <div class="scratch-preview">
->  <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/1452728680/?autostart=false" frameborder="0"></iframe>
+>  <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/1452752182/?autostart=false" frameborder="0"></iframe>
 > </div>
 
 > [!PRINTONLY]
