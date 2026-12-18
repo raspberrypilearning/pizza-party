@@ -46,7 +46,7 @@ Rien ne change encore, parce que `pizzas par clic`{:class="block3variables"} est
 >
 > Ajoute ton premier équipement en tant que nouveau sprite. Choisis quelque chose qui semble améliorer chaque clic, comme un outil, une machine, un power-up ou un badge. Le projet de démonstration utilise un coupeur.
 >
-> Utilise ton propre équipement, ou enregistre [le sprite coupeur] (images/cutter-sprite.png) et importe-le avec **Télécharger**.
+> Utilise ton propre équipement, ou enregistre [le sprite coupeur](images/cutter-sprite.png) et importe-le avec **Télécharger**.
 >
 > ![Le coupeur du projet démo.](images/cutter.png)
 

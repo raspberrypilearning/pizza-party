@@ -118,7 +118,7 @@ Clique jusqu'à ce que le score atteigne 3000. Achète le four et vérifie que s
 > when I receive [démarrage v]
 > +wait until <<(pizzas) > (10000)> and <(pizzas par clic) = (24)>>
 > start sound (Win v)
-> say [Tu as gagné !] for (2) seconds
+> say [Tu as gagné !] for (2) seconds
 > stop [tout v]
 > ```
 

@@ -8,7 +8,7 @@ Ajoute un assistant qui fait des pizzas chaque seconde, même lorsque le joueur 
 >
 > <img src="images/chef.png" alt="The demo project's chef helper." width="300" height="300" style="object-fit: contain;">
 >
-> Utilise ton assistant, ou enregistre [le sprite chef] (images/chef-sprite.png) et importe-le avec **Télécharger**.
+> Utilise ton assistant, ou enregistre [le sprite chef](images/chef-sprite.png) et importe-le avec **Télécharger**.
 
 > [!TASK]
 >

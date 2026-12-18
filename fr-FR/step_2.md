@@ -121,7 +121,7 @@ Clique sur ton sprite. La variable de ton score augmente.
 > when I receive [démarrage v]
 > wait until <(pizzas) > (10000)>
 > start sound (Win v)
-> say [Tu as gagné !] for (2) seconds
+> say [Tu as gagné !] for (2) seconds
 > stop [tout v]
 > ```
 
