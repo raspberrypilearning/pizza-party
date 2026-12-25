@@ -1,10 +1,10 @@
-## Rendi l'equipaggiamento animato
+## Rendi animato l'equipaggiamento
 
 Fai in modo che le tue attrezzature si muovano, così la loro sezione sembrerà più vivace.
 
 > [!TASK]
 >
-> Aggiungi questo script al tuo primo pezzo di equipaggiamento. Orienta lo sprite in direzione `90` per iniziare il livello, quindi lo fa oscillare avanti e indietro all'infinito.
+> Aggiungi questo script al tuo primo pezzo di equipaggiamento. It points the sprite in direction `90`{:class="block3motion"} to start level, then rocks it back and forth forever.
 >
 > <p align="center"><img src="images/cutter.png" alt="Cutter sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
