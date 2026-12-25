@@ -25,7 +25,7 @@ Donne à tes assistants une légère impulsion pour qu'ils paraissent occupés a
 
 > [!TASK]
 >
-> Ajoute le même script à ton autre assistant en le faisant glisser sur lui dans la liste des sprites. Si cet assistant a une taille différente, change le nombre dans `mettre la taille à`{:class="block3looks"}.
+> Ajoute le même script à ton autre assistant en le faisant glisser sur lui dans la liste des sprites. Si cet assistant a une taille différente, change le nombre dans `mettre la taille à `{:class="block3looks"}.
 
 Clique sur le drapeau vert. Chaque assistant devrait grandir de 10 au total, rétrécir de 10, puis revenir à sa taille initiale avant la prochaine impulsion. Laisse le jeu tourner et vérifie que les indicateurs continuent de clignoter pendant que le score augmente chaque seconde. Arrête le jeu à mi-impulsion et recommence : les assistants devraient avoir retrouvé leur taille normale.
 
@@ -34,12 +34,3 @@ Clique sur le drapeau vert. Chaque assistant devrait grandir de 10 au total, ré
 > Les petites animations qui rendent un jeu vivant sans modifier ses règles font partie de **sensation de jeu**, parfois appelé **juice** (jus).
 
 > [!SAVE]
-
-***
-Ce projet a été traduit par des bénévoles:
-
-Michel Arnols
-
-Jonathan Vannieuwkerke
- 
-Grâce aux bénévoles, nous pouvons donner aux gens du monde entier la chance d'apprendre dans leur propre langue. Vous pouvez nous aider à atteindre plus de personnes en vous portant volontaire pour la traduction - plus d'informations sur [rpf.io/translate](https://rpf.io/translate).
