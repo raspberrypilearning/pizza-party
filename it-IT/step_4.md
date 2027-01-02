@@ -1,6 +1,6 @@
 ## Aggiungi altro equipaggiamento
 
-Parti dal prototipo della taglierina con altri due potenziamenti che rendono ogni clic ancora più prezioso.
+Parti dal prototipo della rotella tagliapizza con altri due potenziamenti che rendono ogni clic ancora più prezioso.
 
 > [!TASK]
 >
@@ -12,7 +12,7 @@ Parti dal prototipo della taglierina con altri due potenziamenti che rendono ogn
 
 > [!TASK]
 >
-> Utilizza la casella **Dimensione** sotto lo Stage per ridimensionare il mattarello, quindi trascinalo accanto alla rotella. Il mattarello del progetto demo ha una dimensione del 30%.
+> Utilizza la casella **Dimensione** sotto lo Stage per ridimensionare il mattarello, quindi trascinalo accanto alla rotella tagliapizza. The demo project's rolling pin is 30% size.
 
 > [!TASK]
 >
@@ -22,7 +22,7 @@ Parti dal prototipo della taglierina con altri due potenziamenti che rendono ogn
 
 > [!TASK]
 >
-> Copia i due script della taglierina sul mattarello trascinando ciascuno script sul mattarello nell'elenco degli sprite. Aggiungi anche i suoni `Alert`{:class="block3sound"} e `Tada`{:class="block3sound"}.
+> Copia i due script della rotella tagliapizza sul mattarello trascinando ciascuno script sul mattarello nell'elenco degli sprite. Aggiungi anche i suoni `Alert`{:class="block3sound"} e `Tada`{:class="block3sound"}.
 >
 > > [!NOPRINT]
 > >
@@ -30,27 +30,27 @@ Parti dal prototipo della taglierina con altri due potenziamenti che rendono ogn
 
 > [!TASK]
 >
-> Aggiorna gli script copiati per il mattarello. Costa `500` e porta `pizze per clic`{:class="block3variables"} a `6`.
+> Aggiorna gli script copiati per il mattarello. It costs 500 and adds `4`{:class="block3variables"} to `pizzas per click`{:class="block3variables"}.
 >
 > <p align="center"><img src="images/rolling_pin.png" alt="Rolling pin sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [non trascinabile v]
+> when I receive [start v]
+> set drag mode [not draggable v]
 > switch costume to (rolling_pin v)
 > hide
-> wait until <(pizze) > (499)>
+> wait until <(pizzas) > (499)>
 > show
 > start sound (Alert v)
-> say [Nuovo equipaggiamento sbloccato!] for (2) seconds
+> say [New equipment unlocked!] for (2) seconds
 > ```
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [number v]) = (1)> and <(pizze) > (499)>> then
+> if <<(costume [number v]) = (1)> and <(pizzas) > (499)>> then
 > start sound (Tada v)
-> change [pizze v] by (-500)
-> set [pizze per clic v] to (6)
+> change [pizzas v] by (-500)
+> change [pizzas per click v] by (4)
 > next costume
 > end
 > ```
@@ -67,7 +67,7 @@ Clicca fino a quando il punteggio raggiunge 500. Il mattarello appare; cliccaci 
 
 > [!TASK]
 >
-> Ridimensiona il forno e trascinalo accanto agli altri equipaggiamenti. Il forno del progetto demo ha una dimensione del 17%.
+> Ridimensiona il forno e trascinalo accanto agli altri equipaggiamenti. The demo project's oven is 17% size.
 
 > [!TASK]
 >
@@ -81,46 +81,45 @@ Clicca fino a quando il punteggio raggiunge 500. Il mattarello appare; cliccaci 
 
 > [!TASK]
 >
-> Aggiorna gli script copiati per il forno. Costa `3000` e porta `pizze per clic`{:class="block3variables"} a `24`.
+> Aggiorna gli script copiati per il forno. It costs 3000 and adds `18`{:class="block3variables"} to `pizzas per click`{:class="block3variables"}.
 >
 > <p align="center"><img src="images/oven.png" alt="Oven sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [non trascinabile v]
+> when I receive [start v]
+> set drag mode [not draggable v]
 > switch costume to (oven v)
 > hide
-> wait until <(pizze) > (2999)>
+> wait until <(pizzas) > (2999)>
 > show
 > start sound (Alert v)
-> say [Nuovo equipaggiamento sbloccato!] for (2) seconds
+> say [New equipment unlocked!] for (2) seconds
 > ```
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [number v]) = (1)> and <(pizze) > (2999)>> then
+> if <<(costume [number v]) = (1)> and <(pizzas) > (2999)>> then
 > start sound (Tada v)
-> change [pizze v] by (-3000)
-> set [pizze per clic v] to (24)
+> change [pizzas v] by (-3000)
+> change [pizzas per click v] by (18)
 > next costume
 > end
 > ```
 
-Clicca fino a quando il punteggio raggiunge 3000. Acquista il forno e verifica che appaia il suo costume con la spunta verde e ogni clic valga 24. A questo punto, gli aiutanti possono anche guadagnare le pizze necessarie per sbloccare l'equipaggiamento; il fumetto chiarisce il significato dell'avviso.
+Clicca fino a quando il punteggio raggiunge 3000. Buy the oven and check that its green-tick costume appears. With all three pieces of equipment, each click is worth 24.
 
 > [!TASK]
 >
-> Per vincere, fai in modo che un giocatore abbia bisogno di ottenere tutti gli equipaggiamenti. Sullo sprite principale del tuo clicker, aggiorna `attendi fino a quando`{:class="block3control"} in modo che il giocatore abbia bisogno di un punteggio alto **e** di tutto l'equipaggiamento (che imposta `pizze per clic`{:class="block3variables"} a `24` nel progetto demo).
+> Per vincere, fai in modo che un giocatore abbia bisogno di ottenere tutti gli equipaggiamenti. On your main clicker sprite, update the `wait until`{:class="block3control"} so the player needs a high score **and** all the equipment (in the demo project, all three together make `pizzas per click`{:class="block3variables"} equal `24`{:class="block3variables"}).
 >
 > <p align="center"><img src="images/pizza.png" alt="Pizza sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when green flag clicked
-> set drag mode [non trascinabile v]
-> +wait until <<(pizze) > (10000)> and <(pizze per clic) = (24)>>
+> when I receive [start v]
+> +wait until <<(pizzas) > (10000)> and <(pizzas per click) = (24)>>
 > start sound (Win v)
-> say [Hai vinto!] for (2) seconds
-> stop [tutto v]
+> say [You Win!] for (2) seconds
+> stop [all v]
 > ```
 
 Acquista tutti e tre i pezzi di equipaggiamento. Il messaggio di vittoria ora appare solo quando il progetto demo è completamente configurato.

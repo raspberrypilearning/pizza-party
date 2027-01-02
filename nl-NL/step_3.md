@@ -20,8 +20,8 @@ Voeg apparatuur toe die de speler kan vrijspelen, zodat elke klik meer waarde he
 >
 > ```blocks3
 > when green flag clicked
-> set [pizza's v] to (0)
-> +set [pizza's per klik v] to (1)
+> set [pizzas v] to (0)
+> +set [pizzas per click v] to (1)
 > broadcast (start v)
 > ```
 
@@ -34,7 +34,7 @@ Voeg apparatuur toe die de speler kan vrijspelen, zodat elke klik meer waarde he
 > ```blocks3
 > when this sprite clicked
 > start sound (Tennis Hit v)
-> +change [pizza's v] by (pizza's per klik)
+> +change [pizzas v] by (pizzas per click)
 > change size by (10)
 > wait (0.05) seconds
 > change size by (-10)
@@ -66,7 +66,7 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 >
 > Verander het tweede uiterlijk zodat duidelijk te zien is dat het apparaat is aangeschaft. Het demo-project voegt een groene vinkje toe.
 >
-> <p align="center"><img src="images/cutter2.png" alt="Het snijder uiterlijk met een groen vinkje toegevoegd." width="180"></p>
+> <p align="center"><img src="images/cutter2.png" alt="The cutter costume with a green tick added." width="180"></p>
 
 > [!TASK]
 >
@@ -80,8 +80,8 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 >
 > ```blocks3
 > when I receive [start v]
-> set drag mode [niet sleepbaar v]
-> switch costume to (snijder v)
+> set drag mode [not draggable v]
+> switch costume to (cutter v)
 > hide
 > ```
 
@@ -93,13 +93,13 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 >
 > ```blocks3
 > when I receive [start v]
-> set drag mode [niet sleepbaar v]
-> switch costume to (snijder v)
+> set drag mode [not draggable v]
+> switch costume to (cutter v)
 > hide
-> +wait until <(pizza's) > (24)>
+> +wait until <(pizzas) > (24)>
 > +show
 > +start sound (Alert v)
-> +say [Nieuwe apparatuur ontgrendeld!] for (2) seconds
+> +say [New equipment unlocked!] for (2) seconds
 > ```
 
 > [!TIP]
@@ -118,10 +118,10 @@ Er verandert nog niets, omdat `pizza's per klik`{:class="block3variables"} nog s
 >
 > ```blocks3
 > when this sprite clicked
-> if <<(costume [nummer v]) = (1)> and <(pizza's) > (24)>> then
+> if <<(costume [number v]) = (1)> and <(pizzas) > (24)>> then
 > start sound (Tada v)
-> change [pizza's v] by (-25)
-> change [pizza's per klik v] by (1)
+> change [pizzas v] by (-25)
+> change [pizzas per click v] by (1)
 > next costume
 > end
 > ```

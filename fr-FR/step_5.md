@@ -8,7 +8,7 @@ Ajoute un assistant qui fait des pizzas chaque seconde, même lorsque le joueur 
 >
 > <img src="images/chef.png" alt="The demo project's chef helper." width="300" height="300" style="object-fit: contain;">
 >
-> Utilise ton assistant, ou enregistre [le sprite chef](images/chef-sprite.png) et importe-le avec **Télécharger**.
+> Utilise ton assistant, ou enregistre [le sprite chef] (images/chef-sprite.png) et importe-le avec **Télécharger**.
 
 > [!TASK]
 >
@@ -34,7 +34,7 @@ Ajoute un assistant qui fait des pizzas chaque seconde, même lorsque le joueur 
 
 > [!TASK]
 >
-> Clique sur la **Scène**{:class="block3looks"} et donne des valeurs de départ aux variables d'assistant sur le drapeau vert.
+> Clique sur la **Scène**{: class="block3looks"} et donne des valeurs de départ aux variables d'assistant sur le drapeau vert.
 >
 > Le premier assistant coûte 50, donc le coupeur se débloque toujours en premier à 25.
 >
@@ -43,14 +43,14 @@ Ajoute un assistant qui fait des pizzas chaque seconde, même lorsque le joueur 
 > ```blocks3
 > when green flag clicked
 > set [pizzas v] to (0)
-> set [pizzas par clic v] to (1)
+> set [pizzas per click v] to (1)
 > +set [chefs v] to (0)
-> +set [prix chef v] to (50)
-> +set [pizzas par seconde v] to (0)
-> broadcast (démarrage v)
+> +set [chef price v] to (50)
+> +set [pizzas per second v] to (0)
+> broadcast (start v)
 > ```
 
-Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `chefs`{:class="block3variables"} à 0, `prix chef`{:class="block3variables"} à 50, et `pizzas par seconde`{:class="block3variables"} à 0.
+Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `chefs`{:class="block3variables"} à 0, `prix chef `{:class="block3variables"} à 50, et `pizzas par seconde`{:class="block3variables"} à 0.
 
 > [!TASK]
 >
@@ -63,7 +63,7 @@ Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `chefs`{:cl
 > ```blocks3
 > when this sprite clicked
 > start sound (Clang v)
-> change [pizzas v] by ((0) - (prix chef))
+> change [pizzas v] by ((0) - (chef price))
 > change [chefs v] by (1)
 > ```
 
@@ -74,11 +74,11 @@ Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `chefs`{:cl
 > Multiplier par `1.15`{:class="block3operators"} ajoute 15% à l'ancien prix. `arrondi`{:class="block3operators"} conserve le nouveau prix sous forme de nombre entier.
 >
 > ```blocks3
-> when this sprite clicked
-> start sound (Clang v)
-> change [pizzas v] by ((0) - (prix chef))
-> change [chefs v] by (1)
-> +set [prix chef v] to (round ((prix chef) * (1.15)))
+> quand ce sprite est cliqué
+> jouer le son (Clang v)
+> ajouter((0) - (prix chef)) à [pizzas v] 
+> ajouter 1 à [chefs v] 
+> +mettre [prix chef v] à (arrondir ((prix chef) * (1,15)))
 > ```
 
 Le premier assistant coûte 50 pizzas. Après l'achat, `chefs`{:class="block3variables"} devrait être égal à 1 et `prix chef`{:class="block3variables"} devrait être égal à 57.
@@ -97,10 +97,10 @@ Le premier assistant coûte 50 pizzas. Après l'achat, `chefs`{:class="block3var
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [non glissable v]
+> set drag mode [not draggable v]
 > hide
 > forever
-> if <(pizzas) > ((prix chef) - (1))> then
+> if <(pizzas) > ((chef price) - (1))> then
 > show
 > else
 > hide
@@ -121,8 +121,8 @@ Clique sur le drapeau vert et clique sur le sprite principal. L'assistant devrai
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> define mettre à jour les pizzas par seconde
-> set [pizzas par seconde v] to (chefs)
+> define update pizzas per second
+> set [pizzas per second v] to (chefs)
 > ```
 
 > [!TIP]
@@ -133,47 +133,47 @@ Clique sur le drapeau vert et clique sur le sprite principal. L'assistant devrai
 >
 > Ajoute un script qui exécute le nouveau bloc chaque fois qu'un assistant demande la mise à jour du prix.
 >
-> Dans le bloc `quand je reçois`{:class="block3events"}, ouvre le menu messages, choisis **Nouveau message**, et nomme-le `mettre à jour`{:class="block3events"}.
+> Dans le bloc `quand je reçois`{:class="block3events"}, ouvre le menu messages, choisis **Nouveau message**, et nomme-le `mise à jour`{:class="block3events"}.
 >
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> when I receive (mettre à jour v)
-> mettre à jour pizzas par seconde :: custom
+> when I receive (update v)
+> update pizzas per second :: custom
 > ```
 
 > [!TASK]
 >
-> Envoie `mettre à jour`{:class="block3events"} à la fin du script d'achat de l'assistant afin que la Scène recalcule le prix après chaque achat.
+> Envoie `mise à jour`{:class="block3events"} à la fin du script d'achat de l'assistant afin que la Scène recalcule le prix après chaque achat.
 >
 > <p align="center"><img src="images/chef.png" alt="Chef sprite icon." width="96" height="96" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when this sprite clicked
 > start sound (Clang v)
-> change [pizzas v] by ((0) - (prix chef))
+> change [pizzas v] by ((0) - (chef price))
 > change [chefs v] by (1)
-> set [prix chef v] to (round ((prix chef) * (1.15)))
-> +broadcast (mettre à jour v)
+> set [chef price v] to (round ((chef price) * (1.15)))
+> +broadcast (update v)
 > ```
 
 > [!TASK]
 >
-> Termine le script de drapeau vert avec l'horloge du jeu. Remplace `mettre pizzas par seconde à 0`{:class="block3variables"} par ton bloc `mettre à jour pizzas par seconde`{:class="block3custom"}. Ensuite, après `envoyer à tous (démarrage)`{:class="block3events"}, ajoute une boucle `répéter indéfiniment`{:class="block3control"} qui ajoute le prix actuel de `pizzas par seconde`{:class="block3variables"} au score chaque seconde.
+> Termine le script de drapeau vert avec l'horloge du jeu. Remplace `mettre pizzas par seconde à 0`{:class="block3variables"} par ton bloc `mise à jour pizzas par seconde`{:class="block3custom"}. Ensuite, après `envoyer à tous (démarrage)`{:class="block3events"}, ajoute une boucle `répéter indéfiniment`{:class="block3control"} qui ajoute le prix actuel de `pizzas par seconde`{:class="block3variables"} au score chaque seconde.
 >
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
 > when green flag clicked
 > set [pizzas v] to (0)
-> set [pizzas par clic v] to (1)
+> set [pizzas per click v] to (1)
 > set [chefs v] to (0)
-> set [prix chef v] to (50)
-> +mettre à jour les pizzas par seconde :: custom
-> broadcast (démarrage v)
+> set [chef price v] to (50)
+> +update pizzas per second :: custom
+> broadcast (start v)
 > +forever
 > wait (1) seconds
-> change [pizzas v] by (pizzas par seconde)
+> change [pizzas v] by (pizzas per second)
 > end
 > ```
 

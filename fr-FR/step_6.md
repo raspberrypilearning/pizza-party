@@ -43,16 +43,16 @@ Ajoute un second assistant plus performant qui fait cinq pizzas par seconde au l
 > ```blocks3
 > when green flag clicked
 > set [pizzas v] to (0)
-> set [pizzas par clic v] to (1)
+> set [pizzas per click v] to (1)
 > set [chefs v] to (0)
-> set [prix chef v] to (50)
-> +set [grands-mères v] to (0)
-> +set [prix grand-mère v] to (100)
-> mettre à jour les pizzas par seconde :: custom
-> broadcast (démarrage v)
+> set [chef price v] to (50)
+> +set [grannies v] to (0)
+> +set [granny price v] to (100)
+> update pizzas per second :: custom
+> broadcast (start v)
 > forever
 > wait (1) seconds
-> change [pizzas v] by (pizzas par seconde)
+> change [pizzas v] by (pizzas per second)
 > end
 > ```
 
@@ -69,10 +69,10 @@ Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `grands-mè
 > ```blocks3
 > when this sprite clicked
 > start sound (Collect v)
-> change [pizzas v] by ((0) - (prix grand-mère))
-> change [grands-mères v] by (1)
-> set [prix grand-mère v] to (round ((prix grand-mère) * (1.15)))
-> broadcast (mettre à jour v)
+> change [pizzas v] by ((0) - (granny price))
+> change [grannies v] by (1)
+> set [granny price v] to (round ((granny price) * (1.15)))
+> broadcast (update v)
 > ```
 
 > [!TASK]
@@ -83,10 +83,10 @@ Clique sur le drapeau vert. Les nouvelles lectures devraient montrer `grands-mè
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [non glissable v]
+> set drag mode [not draggable v]
 > hide
 > forever
-> if <(pizzas) > ((prix grand-mère) - (1))> then
+> if <(pizzas) > ((granny price) - (1))> then
 > show
 > else
 > hide
@@ -98,15 +98,15 @@ Clique sur le drapeau vert et augmente le score. Le premier assistant devrait ap
 
 > [!TASK]
 >
-> Mets à jour la définition `mettre à jour les pizzas par seconde`{:class="block3custom"}.
+> Mets à jour la définition `mise à jour pizzas par seconde`{:class="block3custom"}.
 >
 > Le nombre de chefs représente déjà leur contribution, car chacun prépare une pizza par seconde. Chaque grand-mère en fait cinq, donc multiplie seulement `grands-mères`{:class="block3variables"} par `5`{:class="block3operators"}.
 >
 > <p align="center"><img src="images/stage.png" alt="Stage icon." width="82" height="108" style="object-fit: contain;"></p>
 >
 > ```blocks3
-> define mettre à jour les pizzas par seconde
-> set [pizzas par seconde v] to ((chefs) + ((grands-mères) * (5)))
+> define update pizzas per second
+> set [pizzas per second v] to ((chefs) + ((grannies) * (5)))
 > ```
 
 > [!TIP]
